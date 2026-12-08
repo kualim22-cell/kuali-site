@@ -1035,6 +1035,574 @@
    "destacado": false,
    "visible": true,
    "sku": "colchon_extra_cardenal_ind"
+  },
+  {
+   "id": "sala_winners",
+   "nombre": "Sala Winners",
+   "precio": 12900,
+   "categoria": "Salas",
+   "descripcion": "Sala Winners de 3 piezas (sofá, loveseat e individual). Respaldos capitonados en tela color naranja combinada con tapiz café en brazos y base, para darle un toque moderno y llamativo a tu sala.",
+   "caracteristicas": [
+    "Juego de 3 piezas: sofá, loveseat e individual",
+    "Respaldos capitonados",
+    "Tela naranja combinada con tapiz café",
+    "Brazos acolchonados"
+   ],
+   "imagenes": [
+    "imgs/sala_winners-1.jpg"
+   ],
+   "destacado": false,
+   "visible": true,
+   "sku": "sala_winners"
+  },
+  {
+   "id": "sala_arizona",
+   "nombre": "Sala Arizona",
+   "precio": 16900,
+   "categoria": "Salas",
+   "descripcion": "Sala Arizona de 3 piezas (sofá, loveseat e individual). Respaldos y asientos acolchonados en tela color arena, combinada con tapiz café en brazos laterales y base. Brazos amplios y mullidos para un descanso cómodo todos los días.",
+   "caracteristicas": [
+    "Juego de 3 piezas: sofá, loveseat e individual",
+    "Tela color arena con tapiz café",
+    "Respaldos acolchonados tipo capitonado",
+    "Brazos amplios y mullidos"
+   ],
+   "imagenes": [
+    "imgs/sala_arizona-1.jpg"
+   ],
+   "destacado": false,
+   "visible": true,
+   "sku": "sala_arizona"
+  },
+  {
+   "id": "sala_paulina",
+   "nombre": "Sala Paulina",
+   "precio": 13900,
+   "categoria": "Salas",
+   "descripcion": "Sala Paulina de 3 piezas (sofá, loveseat e individual). Tapizada en tela color crema con brazos redondeados y cordón decorativo en la base, acompañada de cojines con estampado de rombos en tonos tierra.",
+   "caracteristicas": [
+    "Juego de 3 piezas: sofá, loveseat e individual",
+    "Tela color crema",
+    "Brazos redondeados",
+    "Cojines decorativos incluidos",
+    "Detalle de cordón en la base"
+   ],
+   "imagenes": [
+    "imgs/sala_paulina-1.jpg"
+   ],
+   "destacado": false,
+   "visible": true,
+   "sku": "sala_paulina"
+  },
+  {
+   "id": "sala_xcaret",
+   "nombre": "Sala Xcaret",
+   "precio": 18900,
+   "categoria": "Salas",
+   "descripcion": "Sala Xcaret de 3 piezas (sofá, loveseat e individual). Tapizada en tela color chocolate con detalles en naranja terracota, brazos amplios y redondeados, asientos con cojín y patas metálicas. Incluye cojines decorativos a juego.",
+   "caracteristicas": [
+    "Juego de 3 piezas: sofá, loveseat e individual",
+    "Tela color chocolate con detalles en naranja",
+    "Brazos amplios y redondeados",
+    "Patas metálicas",
+    "Cojines decorativos incluidos"
+   ],
+   "imagenes": [
+    "imgs/sala_xcaret-1.jpg",
+    "imgs/sala_xcaret-2.jpg"
+   ],
+   "destacado": false,
+   "visible": true,
+   "sku": "sala_xcaret"
+  },
+  {
+   "id": "sala_angy",
+   "nombre": "Sala Angy",
+   "precio": 11900,
+   "categoria": "Salas",
+   "descripcion": "Sala Angy de 3 piezas (sofá, loveseat e individual). Asientos y respaldos en tela jacquard con rayas en tonos turquesa y beige, combinada con tela negra en brazos y base. Detalles en madera en los frentes de los brazos y en la base.",
+   "caracteristicas": [
+    "Juego de 3 piezas: sofá, loveseat e individual",
+    "Tela jacquard turquesa con rayas beige",
+    "Tela negra en brazos y base",
+    "Detalles en madera",
+    "Brazos redondeados"
+   ],
+   "imagenes": [
+    "imgs/sala_angy-1.jpg"
+   ],
+   "destacado": false,
+   "visible": true,
+   "sku": "sala_angy"
+  },
+  {
+   "id": "sala_copenhague",
+   "nombre": "Sala Copenhague",
+   "precio": 13400,
+   "categoria": "Salas",
+   "descripcion": "Sala Copenhague de 3 piezas (sofá, loveseat e individual). Tapizada en tela color café con franjas doradas en respaldos y asientos, brazos amplios y redondeados, con detalles tallados en madera en los frentes y la base.",
+   "caracteristicas": [
+    "Juego de 3 piezas: sofá, loveseat e individual",
+    "Tela café con franjas doradas",
+    "Brazos amplios y redondeados",
+    "Detalles tallados en madera"
+   ],
+   "imagenes": [
+    "imgs/sala_copenhague-1.jpg"
+   ],
+   "destacado": false,
+   "visible": true,
+   "sku": "sala_copenhague"
+  },
+  {
+   "id": "sala_texas",
+   "nombre": "Sala Texas",
+   "precio": 13900,
+   "categoria": "Salas",
+   "descripcion": "Sala Texas de 3 piezas (sofá, loveseat e individual). Tapizada en tela jacquard color champaña con rayas y relieve, respaldos y brazos abullonados, combinada con tela lisa dorada en laterales y base. Detalles en madera en los brazos.",
+   "caracteristicas": [
+    "Juego de 3 piezas: sofá, loveseat e individual",
+    "Tela jacquard color champaña con rayas",
+    "Respaldos y brazos abullonados",
+    "Tela lisa dorada en laterales y base",
+    "Detalles en madera"
+   ],
+   "imagenes": [
+    "imgs/sala_texas-1.jpg"
+   ],
+   "destacado": false,
+   "visible": true,
+   "sku": "sala_texas"
+  },
+  {
+   "id": "sala_ivonne",
+   "nombre": "Sala Ivonne",
+   "precio": 11900,
+   "categoria": "Salas",
+   "descripcion": "Sala Ivonne esquinera en forma de L, con chaise longue. Tapizada en tela color chocolate con costuras decorativas en contraste, respaldos con cojines y brazos rectos. Incluye cojines decorativos con estampado de círculos en tonos naranja, turquesa y café.",
+   "caracteristicas": [
+    "Sala esquinera en L con chaise longue",
+    "Tela color chocolate con costura decorativa",
+    "Respaldo con cojines",
+    "Brazos rectos",
+    "Cojines decorativos incluidos"
+   ],
+   "imagenes": [
+    "imgs/sala_ivonne-1.jpg"
+   ],
+   "destacado": false,
+   "visible": true,
+   "sku": "sala_ivonne"
+  },
+  {
+   "id": "sala_melani",
+   "nombre": "Sala Melani",
+   "precio": 21900,
+   "categoria": "Salas",
+   "descripcion": "Sala Melani de 3 piezas (sofá, loveseat e individual) de estilo clásico. Tapizada en tela jacquard de rayas con motivos florales en tonos verde suave, beige y dorado, con brazos enrollados, cordón decorativo en la base y cojines con fleco y borlas a juego.",
+   "caracteristicas": [
+    "Juego de 3 piezas: sofá, loveseat e individual",
+    "Estilo clásico",
+    "Tela jacquard de rayas con motivos florales",
+    "Brazos enrollados",
+    "Cordón decorativo en la base",
+    "Cojines con fleco y borlas incluidos"
+   ],
+   "imagenes": [
+    "imgs/sala_melani-1.jpg"
+   ],
+   "destacado": false,
+   "visible": true,
+   "sku": "sala_melani"
+  },
+  {
+   "id": "sala_paola",
+   "nombre": "Sala Paola",
+   "precio": 12900,
+   "categoria": "Salas",
+   "descripcion": "Sala Paola esquinera modular con mesa de esquina y mesa de centro triangular. Asientos y respaldos en tela aterciopelada color naranja terracota, combinada con tapiz café oscuro con costuras decorativas en contraste. Incluye cojines decorativos.",
+   "caracteristicas": [
+    "Sala esquinera modular",
+    "Mesa de esquina y mesa de centro triangular",
+    "Tela aterciopelada naranja con tapiz café oscuro",
+    "Costuras decorativas en contraste",
+    "Cojines decorativos incluidos"
+   ],
+   "imagenes": [
+    "imgs/sala_paola-1.jpg"
+   ],
+   "destacado": false,
+   "visible": true,
+   "sku": "sala_paola"
+  },
+  {
+   "id": "sala_daniela",
+   "nombre": "Sala Daniela",
+   "precio": 24900,
+   "categoria": "Salas",
+   "descripcion": "Sala Daniela de 3 piezas (sofá, loveseat e individual). Respaldos, asientos y brazos acolchonados en tela estampada de cuadros en tonos café y arena, combinada con tapiz color vino en laterales y base, con patas metálicas cromadas. Los muebles de decoración que aparecen en la foto no están incluidos.",
+   "caracteristicas": [
+    "Juego de 3 piezas: sofá, loveseat e individual",
+    "Tela estampada de cuadros en tonos café y arena",
+    "Tapiz color vino en laterales y base",
+    "Patas metálicas cromadas",
+    "Brazos y respaldos acolchonados"
+   ],
+   "imagenes": [
+    "imgs/sala_daniela-1.jpg"
+   ],
+   "destacado": false,
+   "visible": true,
+   "sku": "sala_daniela"
+  },
+  {
+   "id": "sala_venecia",
+   "nombre": "Sala Venecia",
+   "precio": 14900,
+   "categoria": "Salas",
+   "descripcion": "Sala Venecia de 3 piezas (sofá, loveseat e individual) de estilo clásico. Tapizada en tela jacquard con rayas y motivos florales en tonos azul grisáceo, gris y dorado, con respaldos y brazos abullonados, combinada con tela lisa verde olivo en laterales. Los muebles de decoración que aparecen en la foto no están incluidos.",
+   "caracteristicas": [
+    "Juego de 3 piezas: sofá, loveseat e individual",
+    "Estilo clásico",
+    "Tela jacquard con rayas y motivos florales",
+    "Respaldos y brazos abullonados",
+    "Tela lisa verde olivo en laterales"
+   ],
+   "imagenes": [
+    "imgs/sala_venecia-1.jpg"
+   ],
+   "destacado": false,
+   "visible": true,
+   "sku": "sala_venecia"
+  },
+  {
+   "id": "sala_vallarta",
+   "nombre": "Sala Vallarta",
+   "precio": 12900,
+   "categoria": "Salas",
+   "descripcion": "Sala Vallarta de 3 piezas (sofá, loveseat e individual). Respaldos y asientos abullonados en tela jacquard café con motivos dorados, combinada con tela color miel en brazos, laterales y base, con cordón decorativo. Los muebles de decoración que aparecen en la foto no están incluidos.",
+   "caracteristicas": [
+    "Juego de 3 piezas: sofá, loveseat e individual",
+    "Tela jacquard café con motivos dorados",
+    "Tela color miel en brazos y base",
+    "Cordón decorativo en la base",
+    "Respaldos y brazos abullonados"
+   ],
+   "imagenes": [
+    "imgs/sala_vallarta-1.jpg"
+   ],
+   "destacado": false,
+   "visible": true,
+   "sku": "sala_vallarta"
+  },
+  {
+   "id": "sala_alexa",
+   "nombre": "Sala Alexa",
+   "precio": 15900,
+   "categoria": "Salas",
+   "descripcion": "Sala Alexa de 3 piezas (sofá, loveseat e individual) de líneas modernas. Tapizada en tela color arena con textura tejida, brazos anchos y rectos, con cojines de respaldo estampados en tonos turquesa y gris y cojines decorativos lisos a juego. Los muebles de decoración que aparecen en la foto no están incluidos.",
+   "caracteristicas": [
+    "Juego de 3 piezas: sofá, loveseat e individual",
+    "Líneas modernas",
+    "Tela color arena con textura tejida",
+    "Brazos anchos y rectos",
+    "Cojines de respaldo estampados y cojines decorativos incluidos"
+   ],
+   "imagenes": [
+    "imgs/sala_alexa-1.jpg"
+   ],
+   "destacado": false,
+   "visible": true,
+   "sku": "sala_alexa"
+  },
+  {
+   "id": "sala_marbella",
+   "nombre": "Sala Marbella",
+   "precio": 13900,
+   "categoria": "Salas",
+   "descripcion": "Sala Marbella de 3 piezas (sofá, loveseat e individual). Respaldos y asientos en tela jacquard de rayas color champaña y café, combinada con tela chenille café chocolate en brazos, laterales y base, con detalle decorativo en la base y patas de madera. Los muebles de decoración que aparecen en la segunda foto no están incluidos.",
+   "caracteristicas": [
+    "Juego de 3 piezas: sofá, loveseat e individual",
+    "Tela jacquard de rayas champaña y café",
+    "Tela chenille café chocolate en laterales y base",
+    "Brazos redondeados",
+    "Patas de madera"
+   ],
+   "imagenes": [
+    "imgs/sala_marbella-1.jpg",
+    "imgs/sala_marbella-2.jpg"
+   ],
+   "destacado": false,
+   "visible": true,
+   "sku": "sala_marbella"
+  },
+  {
+   "id": "sala_tashiro",
+   "nombre": "Sala Tashiro",
+   "precio": 12900,
+   "categoria": "Salas",
+   "descripcion": "Sala Tashiro de 3 piezas (sofá, loveseat e individual). Respaldos y asientos acolchonados en tela de rayas color crema y champaña, combinada con tela tejida color arena en brazos, laterales y base, con molduras decorativas de madera. Los muebles de decoración que aparecen en la segunda foto no están incluidos.",
+   "caracteristicas": [
+    "Juego de 3 piezas: sofá, loveseat e individual",
+    "Tela de rayas color crema y champaña",
+    "Tela tejida color arena en laterales y base",
+    "Molduras decorativas de madera",
+    "Respaldos y asientos acolchonados"
+   ],
+   "imagenes": [
+    "imgs/sala_tashiro-1.jpg",
+    "imgs/sala_tashiro-2.jpg"
+   ],
+   "destacado": false,
+   "visible": true,
+   "sku": "sala_tashiro"
+  },
+  {
+   "id": "sala_modular_alondra",
+   "nombre": "Sala Modular Alondra",
+   "precio": 13900,
+   "categoria": "Salas",
+   "descripcion": "Sala modular esquinera Alondra, de módulos que se acomodan en L. Tapizada en tela color naranja terracota con brazos enrollados, cordón y cenefa decorativa en la base, y cojines de respaldo con estampado ondulado en tonos naranja, arena y verde olivo. Los muebles de decoración que aparecen en la segunda foto no están incluidos.",
+   "caracteristicas": [
+    "Sala esquinera modular en L",
+    "Tela color naranja terracota",
+    "Brazos enrollados",
+    "Cenefa y cordón decorativo en la base",
+    "Cojines de respaldo estampados incluidos"
+   ],
+   "imagenes": [
+    "imgs/sala_modular_alondra-1.jpg",
+    "imgs/sala_modular_alondra-2.jpg"
+   ],
+   "destacado": false,
+   "visible": true,
+   "sku": "sala_modular_alondra"
+  },
+  {
+   "id": "sala_modular_yaqui",
+   "nombre": "Sala Modular Yaqui",
+   "precio": 13900,
+   "categoria": "Salas",
+   "descripcion": "Sala modular esquinera Yaqui, de tres módulos que se acomodan en L. Respaldos y asientos capitonados en tela aterciopelada color naranja, combinada con tapiz café en brazos y base, con cojines decorativos a juego.",
+   "caracteristicas": [
+    "Sala esquinera modular de 3 módulos",
+    "Tela aterciopelada naranja con tapiz café",
+    "Respaldos capitonados",
+    "Brazos redondeados",
+    "Cojines decorativos incluidos"
+   ],
+   "imagenes": [
+    "imgs/sala_modular_yaqui-1.jpg"
+   ],
+   "destacado": false,
+   "visible": true,
+   "sku": "sala_modular_yaqui"
+  },
+  {
+   "id": "sala_antara",
+   "nombre": "Sala Antara",
+   "precio": 10900,
+   "categoria": "Salas",
+   "descripcion": "Sala Antara de líneas modernas, conformada por sofá, loveseat y taburete (puff). Asientos y respaldos en tela estampada con letras en tonos azul, café y arena, combinada con tela tejida color gris arena en brazos, laterales y base.",
+   "caracteristicas": [
+    "Juego de 3 piezas: sofá, loveseat y taburete",
+    "Líneas modernas",
+    "Tela estampada en tonos azul, café y arena",
+    "Tela tejida gris arena en brazos y base",
+    "Brazos anchos y redondeados"
+   ],
+   "imagenes": [
+    "imgs/sala_antara-1.jpg"
+   ],
+   "destacado": false,
+   "visible": true,
+   "sku": "sala_antara"
+  },
+  {
+   "id": "sala_kansas",
+   "nombre": "Sala Kansas",
+   "precio": 16900,
+   "categoria": "Salas",
+   "descripcion": "Sala Kansas de 3 piezas (sofá, loveseat e individual) de líneas modernas. Tapizada en tela color taupe con textura tejida, respaldos capitonados y brazos anchos acolchonados, con cojines decorativos estampados en tonos rojo y gris. Los muebles de decoración que aparecen en la foto no están incluidos.",
+   "caracteristicas": [
+    "Juego de 3 piezas: sofá, loveseat e individual",
+    "Líneas modernas",
+    "Tela color taupe con textura tejida",
+    "Respaldos capitonados",
+    "Brazos anchos acolchonados",
+    "Cojines decorativos estampados incluidos"
+   ],
+   "imagenes": [
+    "imgs/sala_kansas-1.jpg"
+   ],
+   "destacado": false,
+   "visible": true,
+   "sku": "sala_kansas"
+  },
+  {
+   "id": "sala_liz",
+   "nombre": "Sala Liz",
+   "precio": 16900,
+   "categoria": "Salas",
+   "descripcion": "Sala Liz de 3 piezas (sofá, loveseat e individual). Asientos y respaldos en tela de rayas color crema y azul marino, combinada con tela tejida azul marino en brazos y laterales, con brazos redondeados y cojines con fleco y borlas a juego. Los muebles de decoración que aparecen en la foto no están incluidos.",
+   "caracteristicas": [
+    "Juego de 3 piezas: sofá, loveseat e individual",
+    "Tela de rayas crema y azul marino",
+    "Tela tejida azul marino en brazos y laterales",
+    "Brazos redondeados",
+    "Cojines con fleco y borlas incluidos"
+   ],
+   "imagenes": [
+    "imgs/sala_liz-1.jpg"
+   ],
+   "destacado": false,
+   "visible": true,
+   "sku": "sala_liz"
+  },
+  {
+   "id": "sala_montse",
+   "nombre": "Sala Montse",
+   "precio": 16900,
+   "categoria": "Salas",
+   "descripcion": "Sala Montse de 3 piezas (sofá, loveseat e individual) de estilo clásico. Respaldos y asientos en tela jacquard de rayas en tonos dorado y rojizo, combinada con tela chenille color rojo en brazos, laterales y base, con molduras talladas en madera. Los muebles de decoración que aparecen en la segunda foto no están incluidos.",
+   "caracteristicas": [
+    "Juego de 3 piezas: sofá, loveseat e individual",
+    "Estilo clásico",
+    "Tela jacquard de rayas dorado y rojizo",
+    "Tela chenille roja en brazos y base",
+    "Molduras talladas en madera"
+   ],
+   "imagenes": [
+    "imgs/sala_montse-1.jpg",
+    "imgs/sala_montse-2.jpg"
+   ],
+   "destacado": false,
+   "visible": true,
+   "sku": "sala_montse"
+  },
+  {
+   "id": "sala_jessi",
+   "nombre": "Sala Jessi",
+   "precio": 10900,
+   "categoria": "Salas",
+   "descripcion": "Sala Jessi de 3 piezas (sofá, loveseat e individual) de estilo clásico. Respaldos y asientos en tela jacquard de rayas en tonos cobre y dorado, combinada con tela chenille color terracota en brazos, laterales y base, con molduras de madera. Los muebles de decoración que aparecen en la foto no están incluidos.",
+   "caracteristicas": [
+    "Juego de 3 piezas: sofá, loveseat e individual",
+    "Estilo clásico",
+    "Tela jacquard de rayas cobre y dorado",
+    "Tela chenille color terracota en brazos y base",
+    "Molduras de madera"
+   ],
+   "imagenes": [
+    "imgs/sala_jessi-1.jpg"
+   ],
+   "destacado": false,
+   "visible": true,
+   "sku": "sala_jessi"
+  },
+  {
+   "id": "sala_karina",
+   "nombre": "Sala Karina",
+   "precio": 14900,
+   "categoria": "Salas",
+   "descripcion": "Sala Karina de 3 piezas (sofá, loveseat e individual) de estilo clásico. Tapizada en tela chenille color café chocolate con brazos enrollados acolchonados, asientos en tela jacquard de rayas con motivos florales en tonos dorado y rojizo, cenefa decorativa en la base y cojines con fleco a juego. Los muebles de decoración que aparecen en la foto no están incluidos.",
+   "caracteristicas": [
+    "Juego de 3 piezas: sofá, loveseat e individual",
+    "Estilo clásico",
+    "Tela chenille café chocolate",
+    "Asientos en tela jacquard de rayas florales",
+    "Brazos enrollados acolchonados",
+    "Cojines con fleco incluidos"
+   ],
+   "imagenes": [
+    "imgs/sala_karina-1.jpg"
+   ],
+   "destacado": false,
+   "visible": true,
+   "sku": "sala_karina"
+  },
+  {
+   "id": "sala_nivada",
+   "nombre": "Sala Nivada",
+   "precio": 16900,
+   "categoria": "Salas",
+   "descripcion": "Sala Nivada de 3 piezas (sofá, loveseat e individual) de líneas modernas. Asientos y respaldos en tela color naranja terracota, combinada con tapiz café en brazos y base, patas metálicas cromadas y cojines decorativos estampados en tonos azul, naranja y café. Los muebles de decoración que aparecen en la segunda foto no están incluidos.",
+   "caracteristicas": [
+    "Juego de 3 piezas: sofá, loveseat e individual",
+    "Líneas modernas",
+    "Tela naranja terracota con tapiz café",
+    "Patas metálicas cromadas",
+    "Cojines decorativos estampados incluidos"
+   ],
+   "imagenes": [
+    "imgs/sala_nivada-1.jpg",
+    "imgs/sala_nivada-2.jpg"
+   ],
+   "destacado": false,
+   "visible": true,
+   "sku": "sala_nivada"
+  },
+  {
+   "id": "sala_imperio",
+   "nombre": "Sala Imperio",
+   "precio": 16900,
+   "categoria": "Salas",
+   "descripcion": "Sala Imperio de 3 piezas (sofá, loveseat e individual) de estilo clásico. Respaldos y asientos en tela jacquard de rayas en tonos dorado y negro, combinada con tela chenille color café en brazos acolchonados, laterales y base, con molduras talladas en madera color caoba. Los muebles de decoración que aparecen en la segunda foto no están incluidos.",
+   "caracteristicas": [
+    "Juego de 3 piezas: sofá, loveseat e individual",
+    "Estilo clásico",
+    "Tela jacquard de rayas dorado y negro",
+    "Tela chenille café en brazos y base",
+    "Molduras talladas en madera color caoba"
+   ],
+   "imagenes": [
+    "imgs/sala_imperio-1.jpg",
+    "imgs/sala_imperio-2.jpg"
+   ],
+   "destacado": false,
+   "visible": true,
+   "sku": "sala_imperio"
+  },
+  {
+   "id": "sala_rustica",
+   "nombre": "Sala Rústica",
+   "precio": 12900,
+   "categoria": "Salas",
+   "descripcion": "Sala Rústica de estilo campestre, conformada por 2 sofás de dos plazas y 1 sillón individual. Estructura y brazos anchos de madera en tono natural, con asientos y respaldos acolchonados en tela color café. Los muebles de decoración que aparecen en la segunda foto no están incluidos.",
+   "caracteristicas": [
+    "Juego de 3 piezas: 2 sofás de dos plazas y 1 sillón individual",
+    "Estilo rústico",
+    "Estructura y brazos de madera color natural",
+    "Asientos y respaldos acolchonados en tela café",
+    "Brazos anchos"
+   ],
+   "imagenes": [
+    "imgs/sala_rustica-1.jpg",
+    "imgs/sala_rustica-2.jpg"
+   ],
+   "destacado": false,
+   "visible": true,
+   "sku": "sala_rustica"
+  },
+  {
+   "id": "sala_alondra",
+   "nombre": "Sala Alondra",
+   "precio": 13900,
+   "categoria": "Salas",
+   "descripcion": "Sala Alondra de 3 piezas (sofá, loveseat e individual). Tapizada en tela aterciopelada color café chocolate con brazos enrollados y acolchonados, cenefa decorativa en la base y cojines de respaldo con estampado de círculos en tonos turquesa y café. Los muebles de decoración que aparecen en la foto no están incluidos.",
+   "caracteristicas": [
+    "Juego de 3 piezas: sofá, loveseat e individual",
+    "Tela aterciopelada color café chocolate",
+    "Brazos enrollados acolchonados",
+    "Cenefa decorativa en la base",
+    "Cojines de respaldo estampados incluidos"
+   ],
+   "imagenes": [
+    "imgs/sala_alondra-1.jpg"
+   ],
+   "destacado": false,
+   "visible": true,
+   "sku": "sala_alondra"
   }
  ]
 }
