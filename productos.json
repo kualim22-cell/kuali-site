@@ -1,1778 +1,2208 @@
 {
- "productos": [
-  {
-   "id": "vitrina_barcelona",
-   "nombre": "Vitrina Barcelona",
-   "precio": 9500,
-   "categoria": "Vitrinas y Alacenas",
-   "descripcion": "Vitrina con puertas de vidrio y cajones en la base. Diseño elegante color negro, ideal para exhibir vajillas y decoración.",
-   "caracteristicas": [
-    "Puertas de vidrio",
-    "Cajones en la base",
-    "Color negro",
-    "Diseño elegante"
-   ],
-   "imagenes": [
-    "imgs/vitrina_barcelona-1.jpg",
-    "imgs/vitrina_barcelona-2.jpg"
-   ],
-   "destacado": false,
-   "visible": true,
-   "sku": "vitrina_barcelona"
-  },
-  {
-   "id": "vitrina_gema",
-   "nombre": "Vitrina Gema",
-   "precio": 6500,
-   "categoria": "Vitrinas y Alacenas",
-   "descripcion": "Vitrina modular de 3 cuerpos con puertas de vidrio y cajones metálicos. Elegante y funcional.",
-   "caracteristicas": [
-    "3 cuerpos modulares",
-    "Puertas de vidrio",
-    "Cajones metálicos"
-   ],
-   "imagenes": [
-    "imgs/vitrina_gema-1.jpg",
-    "imgs/vitrina_gema-2.jpg"
-   ],
-   "destacado": false,
-   "visible": true,
-   "sku": "vitrina_gema"
-  },
-  {
-   "id": "ropero_gran_vestidor",
-   "nombre": "Ropero Gran Vestidor",
-   "precio": 14900,
-   "categoria": "Roperos y Cómodas",
-   "descripcion": "Ropero de gran capacidad con entrepaños superiores, múltiples puertas, cajones y espejo de cuerpo completo.",
-   "caracteristicas": [
-    "Entrepaños superiores",
-    "Múltiples puertas",
-    "Cajones organizadores",
-    "Espejo de cuerpo completo"
-   ],
-   "imagenes": [
-    "imgs/ropero_gran_vestidor-1.jpg",
-    "imgs/ropero_gran_vestidor-2.jpg"
-   ],
-   "destacado": true,
-   "visible": true,
-   "sku": "ropero_gran_vestidor"
-  },
-  {
-   "id": "ropero_atavio",
-   "nombre": "Ropero Atavío",
-   "precio": 10900,
-   "categoria": "Roperos y Cómodas",
-   "descripcion": "Ropero con entrepaños superiores, espejo lateral de cuerpo completo y cajones interiores organizadores. Color negro.",
-   "caracteristicas": [
-    "Entrepaños superiores",
-    "Espejo lateral cuerpo completo",
-    "Cajones organizadores",
-    "Color negro"
-   ],
-   "imagenes": [
-    "imgs/ropero_atavio-1.jpg",
-    "imgs/ropero_atavio-2.jpg"
-   ],
-   "destacado": true,
-   "visible": true,
-   "sku": "ropero_atavio"
-  },
-  {
-   "id": "ropero_cofre",
-   "nombre": "Ropero Cofre 2 Puertas Maletero",
-   "precio": 5900,
-   "categoria": "Roperos y Cómodas",
-   "descripcion": "Ropero compacto con entrepaños superiores, espejo y cajones internos. Ideal para habitaciones pequeñas. Con ruedas.",
-   "caracteristicas": [
-    "Entrepaños superiores",
-    "Espejo",
-    "Cajones internos",
-    "Con ruedas",
-    "Compacto"
-   ],
-   "imagenes": [
-    "imgs/ropero_cofre-1.jpg",
-    "imgs/ropero_cofre-2.jpg",
-    "imgs/ropero_cofre-3.jpg"
-   ],
-   "destacado": false,
-   "visible": true,
-   "sku": "ropero_cofre"
-  },
-  {
-   "id": "ropero_persianas",
-   "nombre": "Ropero Persianas 1.50",
-   "precio": 8900,
-   "categoria": "Roperos y Cómodas",
-   "descripcion": "Ropero estilo clásico con puertas tipo persiana en madera, espejo lateral y cajones en la base. Acabado caoba.",
-   "caracteristicas": [
-    "Puertas tipo persiana",
-    "Espejo lateral",
-    "Cajones en la base",
-    "Acabado caoba"
-   ],
-   "imagenes": [
-    "imgs/ropero_persianas-1.jpg",
-    "imgs/ropero_persianas-2.jpg"
-   ],
-   "destacado": false,
-   "visible": true,
-   "sku": "ropero_persianas"
-  },
-  {
-   "id": "ropero_gala",
-   "nombre": "Ropero Gala 1.50 Puertas Abatibles",
-   "precio": 8900,
-   "categoria": "Roperos y Cómodas",
-   "descripcion": "Ropero con entrepaños superiores, puertas abatibles, espejo de cuerpo completo y cajones en la base. Con ruedas.",
-   "caracteristicas": [
-    "Entrepaños superiores",
-    "Puertas abatibles",
-    "Espejo cuerpo completo",
-    "Con ruedas"
-   ],
-   "imagenes": [
-    "imgs/ropero_gala-1.jpg"
-   ],
-   "destacado": false,
-   "visible": true,
-   "sku": "ropero_gala"
-  },
-  {
-   "id": "comoda_galeria",
-   "nombre": "Cómoda Galería",
-   "precio": 4500,
-   "categoria": "Roperos y Cómodas",
-   "descripcion": "Cómoda con una puerta y 5 cajones amplios con jaladeras de metal. Interior espacioso para organizar ropa. Con ruedas.",
-   "caracteristicas": [
-    "5 cajones amplios",
-    "Jaladeras de metal",
-    "Con ruedas",
-    "1 puerta"
-   ],
-   "imagenes": [
-    "imgs/comoda_galeria-1.jpg",
-    "imgs/comoda_galeria-2.jpg"
-   ],
-   "destacado": false,
-   "visible": true,
-   "sku": "comoda_galeria"
-  },
-  {
-   "id": "alacena_brianna",
-   "nombre": "Alacena Brianna",
-   "precio": 6500,
-   "categoria": "Vitrinas y Alacenas",
-   "descripcion": "Alacena de cocina con puertas de vidrio en la parte superior y puertas sólidas con cajones en la base. Color negro.",
-   "caracteristicas": [
-    "Puertas de vidrio superiores",
-    "Puertas sólidas en base",
-    "Cajones",
-    "Color negro"
-   ],
-   "imagenes": [
-    "imgs/alacena_brianna-1.jpg",
-    "imgs/alacena_brianna-2.jpg"
-   ],
-   "destacado": false,
-   "visible": true,
-   "sku": "alacena_brianna"
-  },
-  {
-   "id": "tocador_nayeli",
-   "nombre": "Tocador Nayeli Espejos",
-   "precio": 7900,
-   "categoria": "Tocadores",
-   "descripcion": "Tocador con espejo iluminado tipo Hollywood, cubierta de espejo y múltiples cajones organizadores.",
-   "caracteristicas": [
-    "Espejo iluminado Hollywood",
-    "Cubierta de espejo",
-    "Múltiples cajones"
-   ],
-   "imagenes": [
-    "imgs/tocador_nayeli-2.jpg"
-   ],
-   "destacado": false,
-   "visible": true,
-   "sku": "tocador_nayeli"
-  },
-  {
-   "id": "tocador_jessica",
-   "nombre": "Tocador Jessica",
-   "precio": 10900,
-   "categoria": "Tocadores",
-   "descripcion": "Tocador amplio con espejo de marco doble iluminado LED, 9 cajones organizadores y amplia superficie de trabajo.",
-   "caracteristicas": [
-    "Espejo LED doble",
-    "9 cajones",
-    "Amplia superficie"
-   ],
-   "imagenes": [
-    "imgs/tocador_jessica-1.jpg",
-    "imgs/tocador_jessica-2.jpg"
-   ],
-   "destacado": true,
-   "visible": true,
-   "sku": "tocador_jessica"
-  },
-  {
-   "id": "tocador_susy",
-   "nombre": "Tocador Susy",
-   "precio": 6900,
-   "categoria": "Tocadores",
-   "descripcion": "Tocador moderno con espejo iluminado Hollywood, cajones laterales y detalles dorados. Diseño compacto y elegante.",
-   "caracteristicas": [
-    "Espejo iluminado Hollywood",
-    "Cajones laterales",
-    "Detalles dorados",
-    "Compacto"
-   ],
-   "imagenes": [
-    "imgs/tocador_susy-1.jpg",
-    "imgs/tocador_susy-2.jpg"
-   ],
-   "destacado": false,
-   "visible": true,
-   "sku": "tocador_susy"
-  },
-  {
-   "id": "base_individual",
-   "nombre": "Base Individual Moderna Tapiz",
-   "precio": 1900,
-   "categoria": "Bases y Camas",
-   "descripcion": "Base de cama individual tapizada en piel sintética color chocolate. Estructura firme, patas de madera.",
-   "caracteristicas": [
-    "Piel sintética",
-    "Color chocolate",
-    "Patas de madera",
-    "Tamaño individual"
-   ],
-   "imagenes": [
-    "imgs/base_individual-1.jpg",
-    "imgs/base_individual-2.jpg"
-   ],
-   "destacado": false,
-   "visible": true,
-   "sku": "base_individual"
-  },
-  {
-   "id": "sala_berlin",
-   "nombre": "Sala Berlín",
-   "precio": 9500,
-   "categoria": "Salas",
-   "descripcion": "Sala tipo L con chaise longue, tapicería capitonada color chocolate con costuras decorativas. Asientos amplios.",
-   "caracteristicas": [
-    "Tipo L con chaise longue",
-    "Tapicería capitonada",
-    "Color chocolate",
-    "Asientos amplios"
-   ],
-   "imagenes": [
-    "imgs/sala_berlin-1.jpg"
-   ],
-   "destacado": false,
-   "visible": true,
-   "sku": "sala_berlin"
-  },
-  {
-   "id": "sala_milan",
-   "nombre": "Sala Milán",
-   "precio": 13900,
-   "categoria": "Salas",
-   "descripcion": "Sala tipo L con chaise longue en tela bouclé color hueso. Diseño moderno y minimalista, cojines incluidos. Patas de madera.",
-   "caracteristicas": [
-    "Tipo L con chaise longue",
-    "Tela bouclé",
-    "Color hueso",
-    "Cojines incluidos",
-    "Patas de madera"
-   ],
-   "imagenes": [
-    "imgs/sala_milan-1.jpg",
-    "imgs/sala_milan-2.jpg",
-    "imgs/sala_milan-3.jpg"
-   ],
-   "destacado": true,
-   "visible": true,
-   "sku": "sala_milan"
-  },
-  {
-   "id": "sala_sarahi",
-   "nombre": "Sala Sarahí",
-   "precio": 13900,
-   "categoria": "Salas",
-   "descripcion": "Sala tipo L en tela microfibra color rojo con base en piel sintética negra. Patas cromadas, cojines incluidos.",
-   "caracteristicas": [
-    "Tipo L",
-    "Microfibra roja",
-    "Base piel sintética negra",
-    "Patas cromadas",
-    "Cojines incluidos"
-   ],
-   "imagenes": [
-    "imgs/sala_sarahi-1.jpg",
-    "imgs/sala_sarahi-2.jpg"
-   ],
-   "destacado": true,
-   "visible": true,
-   "sku": "sala_sarahi"
-  },
-  {
-   "id": "estufa_iem_30",
-   "nombre": "Estufa de Piso IEM 30\" Plata",
-   "precio": 8900,
-   "categoria": "Estufas",
-   "descripcion": "Estufa de piso 30 pulgadas color plata. Gas, cubierta porcelanizada, 6 quemadores estándar, 3 parrillas de alambrón, encendido manual.",
-   "caracteristicas": [
-    "30 pulgadas",
-    "6 quemadores",
-    "Cubierta porcelanizada",
-    "3 parrillas alambrón",
-    "Gas",
-    "Encendido manual"
-   ],
-   "imagenes": [
-    "imgs/estufa_iem_30-1.jpg"
-   ],
-   "destacado": false,
-   "visible": true,
-   "sku": "EI3520BAPS1"
-  },
-  {
-   "id": "estufa_iem_20",
-   "nombre": "Estufa de Piso IEM 20\" Negro",
-   "precio": 5900,
-   "categoria": "Estufas",
-   "descripcion": "Estufa de piso 20 pulgadas color negro. Gas, cubierta porcelanizada, 4 quemadores estándar, 2 parrillas de alambrón, encendido manual.",
-   "caracteristicas": [
-    "20 pulgadas",
-    "4 quemadores",
-    "Cubierta porcelanizada",
-    "2 parrillas alambrón",
-    "Gas",
-    "Encendido manual"
-   ],
-   "imagenes": [
-    "imgs/estufa_iem_20-1.jpg"
-   ],
-   "destacado": false,
-   "visible": true,
-   "sku": "EI5020BAPN1"
-  },
-  {
-   "id": "estufa_mabe_20",
-   "nombre": "Estufa de Piso Mabe 20\" Negro",
-   "precio": 6199,
-   "categoria": "Estufas",
-   "descripcion": "Estufa de piso Mabe 20 pulgadas color negro. Gas, cubierta porcelanizada, 4 quemadores estándar, encendido manual.",
-   "caracteristicas": [
-    "20 pulgadas",
-    "4 quemadores",
-    "Cubierta porcelanizada",
-    "Gas",
-    "Encendido manual",
-    "Termocontrol 5 posiciones"
-   ],
-   "imagenes": [
-    "imgs/estufa_mabe_20-1.jpg"
-   ],
-   "destacado": false,
-   "visible": true,
-   "sku": "EM5022BAPN1"
-  },
-  {
-   "id": "estufa_mabe_30",
-   "nombre": "Estufa de Piso Mabe 30\" Acero",
-   "precio": 9899,
-   "categoria": "Estufas",
-   "descripcion": "Estufa de piso Mabe 30 pulgadas acero inoxidable. 6 quemadores, parrillas de fundición, encendido electrónico.",
-   "caracteristicas": [
-    "30 pulgadas",
-    "6 quemadores",
-    "Acero inoxidable",
-    "Parrillas de fundición",
-    "Encendido electrónico"
-   ],
-   "imagenes": [
-    "imgs/estufa_mabe_30-1.jpg"
-   ],
-   "destacado": true,
-   "visible": true,
-   "sku": "EM7654BFIS3"
-  },
-  {
-   "id": "estufa_mabe_empotre",
-   "nombre": "Estufa de Empotre Mabe 30\" Plata",
-   "precio": 13900,
-   "categoria": "Estufas",
-   "descripcion": "Estufa de empotre Mabe 80 cm acero inoxidable. 6 quemadores con jumbo, capelo de cristal templado, parrillas de fundición.",
-   "caracteristicas": [
-    "80 cm",
-    "6 quemadores",
-    "2 quemadores jumbo",
-    "Capelo cristal templado",
-    "Parrillas de fundición"
-   ],
-   "imagenes": [
-    "imgs/estufa_mabe_empotre-1.jpg"
-   ],
-   "destacado": false,
-   "visible": true,
-   "sku": "MA0C80400CI0"
-  },
-  {
-   "id": "parrilla_iem_51",
-   "nombre": "Parrilla de Gas IEM 51 cm Blanco",
-   "precio": 1950,
-   "categoria": "Estufas",
-   "descripcion": "Parrilla de gas IEM 51 cm color blanco. 4 quemadores troquelados, 2 parrillas de alambrón, encendido manual con cerillo.",
-   "caracteristicas": [
-    "51 cm",
-    "4 quemadores",
-    "Acero inox",
-    "Encendido manual",
-    "Color blanco"
-   ],
-   "imagenes": [
-    "imgs/parrilla_iem_51-1.jpg"
-   ],
-   "destacado": false,
-   "visible": true,
-   "sku": "PSI51BB0"
-  },
-  {
-   "id": "lavadora_mabe_21kg",
-   "nombre": "Lavadora Mabe 21 kg Blanco",
-   "precio": 13900,
-   "categoria": "Lavadoras",
-   "descripcion": "Lavadora automática carga superior Mabe 21 kg. 11 programas, 6 niveles de temperatura, tina de acero inoxidable.",
-   "caracteristicas": [
-    "21 kg",
-    "11 programas",
-    "6 temperaturas",
-    "Tina acero inox",
-    "Carga superior"
-   ],
-   "imagenes": [
-    "imgs/lavadora_mabe_21kg-1.jpg"
-   ],
-   "destacado": true,
-   "visible": true,
-   "sku": "LMA71214VBAB0"
-  },
-  {
-   "id": "lavadora_mabe_24kg",
-   "nombre": "Lavadora Mabe 24 kg Blanco",
-   "precio": 14499,
-   "categoria": "Lavadoras",
-   "descripcion": "Lavadora automática carga superior Mabe 24 kg. 11 ciclos, tapa de vidrio, agitador, tina de acero inoxidable.",
-   "caracteristicas": [
-    "24 kg",
-    "11 ciclos",
-    "Tapa de vidrio",
-    "Agitador",
-    "Tina acero inox"
-   ],
-   "imagenes": [
-    "imgs/lavadora_mabe_24kg-1.jpg"
-   ],
-   "destacado": false,
-   "visible": true,
-   "sku": "LMA74215WBAB1"
-  },
-  {
-   "id": "lavadora_mabe_16kg",
-   "nombre": "Lavadora Mabe 16 kg Blanco",
-   "precio": 11900,
-   "categoria": "Lavadoras",
-   "descripcion": "Lavadora automática carga superior Mabe 16 kg. 7 programas, agitador, tina de acero inoxidable.",
-   "caracteristicas": [
-    "16 kg",
-    "7 programas",
-    "Agitador",
-    "Tina acero inox",
-    "Carga superior"
-   ],
-   "imagenes": [
-    "imgs/lavadora_mabe_16kg-1.jpg"
-   ],
-   "destacado": false,
-   "visible": true,
-   "sku": "LMA76112CBAB0"
-  },
-  {
-   "id": "lavadora_mabe_18kg",
-   "nombre": "Lavadora Mabe 18 kg Blanco",
-   "precio": 12400,
-   "categoria": "Lavadoras",
-   "descripcion": "Lavadora automática carga superior Mabe 18 kg. 3 niveles de agua, 7 programas, agitador, tina de acero inoxidable.",
-   "caracteristicas": [
-    "18 kg",
-    "7 programas",
-    "3 niveles de agua",
-    "Agitador",
-    "Tina acero inox"
-   ],
-   "imagenes": [
-    "imgs/lavadora_mabe_18kg-1.jpg"
-   ],
-   "destacado": false,
-   "visible": true,
-   "sku": "LMA78112CBAB0"
-  },
-  {
-   "id": "lavadora_mabe_19kg",
-   "nombre": "Lavadora Mabe 19 kg Blanco",
-   "precio": 12900,
-   "categoria": "Lavadoras",
-   "descripcion": "Lavadora automática carga superior Mabe 19 kg. 11 ciclos, 6 temperaturas, tapa de vidrio, tina de acero inoxidable.",
-   "caracteristicas": [
-    "19 kg",
-    "11 ciclos",
-    "6 temperaturas",
-    "Tapa de vidrio",
-    "Tina acero inox"
-   ],
-   "imagenes": [
-    "imgs/lavadora_mabe_19kg-1.jpg"
-   ],
-   "destacado": false,
-   "visible": true,
-   "sku": "LMA79114VBAK0"
-  },
-  {
-   "id": "lavadora_mabe_redonda",
-   "nombre": "Lavadora Redonda Mabe 16 kg",
-   "precio": 5490,
-   "categoria": "Lavadoras",
-   "descripcion": "Lavadora redonda Mabe 16 kg. Nivel de agua manual, agitador, tina porcelanizada, desagüe por gravedad.",
-   "caracteristicas": [
-    "16 kg",
-    "Redonda",
-    "Agitador",
-    "Tina porcelanizada",
-    "Desagüe por gravedad"
-   ],
-   "imagenes": [
-    "imgs/lavadora_mabe_redonda-1.jpg"
-   ],
-   "destacado": false,
-   "visible": true,
-   "sku": "LRM16A"
-  },
-  {
-   "id": "refrigerador_mabe_8p",
-   "nombre": "Refrigerador Mabe 8 pies Plata",
-   "precio": 7900,
-   "categoria": "Refrigeradores",
-   "descripcion": "Refrigerador Mabe 8 pies 1 puerta color plata. Despachador de agua 2L, congelador superior, parrillas de cristal templado.",
-   "caracteristicas": [
-    "8 pies",
-    "1 puerta",
-    "Despachador de agua 2L",
-    "Congelador superior",
-    "Cristal templado"
-   ],
-   "imagenes": [
-    "imgs/refrigerador_mabe_8p-1.jpg"
-   ],
-   "destacado": false,
-   "visible": true,
-   "sku": "RMA210PYMRM0"
-  },
-  {
-   "id": "refrigerador_mabe_8p_negro",
-   "nombre": "Refrigerador Mabe 8 pies Negro",
-   "precio": 7900,
-   "categoria": "Refrigeradores",
-   "descripcion": "Refrigerador Mabe 8 pies 1 puerta color negro. Despachador de agua 2L, congelador superior, parrillas de cristal templado.",
-   "caracteristicas": [
-    "8 pies",
-    "1 puerta",
-    "Despachador de agua 2L",
-    "Congelador superior",
-    "Color negro"
-   ],
-   "imagenes": [
-    "imgs/refrigerador_mabe_8p_negro-1.jpg"
-   ],
-   "destacado": false,
-   "visible": true,
-   "sku": "RMA210PYMRP0"
-  },
-  {
-   "id": "refrigerador_mabe_10p",
-   "nombre": "Refrigerador Mabe 10 pies Inox",
-   "precio": 11900,
-   "categoria": "Refrigeradores",
-   "descripcion": "Refrigerador Mabe 10 pies 2 puertas inox mate. Despachador de agua 2L, jaladera full grip, cajón legumbrero con tapa.",
-   "caracteristicas": [
-    "10 pies",
-    "2 puertas",
-    "Inox mate",
-    "Despachador 2L",
-    "Cajón legumbrero"
-   ],
-   "imagenes": [
-    "imgs/refrigerador_mabe_10p-1.jpg"
-   ],
-   "destacado": true,
-   "visible": true,
-   "sku": "RMA250FYMRM0"
-  },
-  {
-   "id": "refrigerador_mabe_10p_pocket",
-   "nombre": "Refrigerador Mabe 10 pies Inox Pocket",
-   "precio": 10900,
-   "categoria": "Refrigeradores",
-   "descripcion": "Refrigerador Mabe 10 pies 2 puertas inox mate. Jaladera tipo pocket, cajón legumbrero cristal, hieleras, hueveras, automático.",
-   "caracteristicas": [
-    "10 pies",
-    "2 puertas",
-    "Jaladera pocket",
-    "Hieleras y hueveras",
-    "Automático"
-   ],
-   "imagenes": [
-    "imgs/refrigerador_mabe_10p_pocket-1.jpg"
-   ],
-   "destacado": false,
-   "visible": true,
-   "sku": "RMA250PVMRM0"
-  },
-  {
-   "id": "sillon_amapola",
-   "nombre": "Sillón Amapola",
-   "precio": 2600,
-   "categoria": "Sillones",
-   "descripcion": "Sillón Amapola con estructura 100% madera de pino. Respaldo envolvente en forma de concha con costuras verticales acolchonadas, asiento acolchonado y patas de madera para mayor resistencia.",
-   "caracteristicas": [
-    "Medidas: 63 cm diámetro x 87 cm alto",
-    "Estructura 100% madera de pino",
-    "Respaldo tipo concha con costuras verticales",
-    "Asiento acolchonado",
-    "Patas de madera"
-   ],
-   "imagenes": [
-    "imgs/sillon_amapola-1.jpg"
-   ],
-   "destacado": false,
-   "visible": true,
-   "sku": "sillon_amapola"
-  },
-  {
-   "id": "comoda_xalapa",
-   "nombre": "Cómoda Xalapa",
-   "precio": 4900,
-   "categoria": "Roperos y Cómodas",
-   "descripcion": "Cómoda Xalapa fabricada 100% en madera de pino. Sección izquierda con 2 puertas abatibles y colgadores metálicos; sección derecha con cajones apilados con jaladeras metálicas. Base con ruedas para fácil desplazamiento.",
-   "caracteristicas": [
-    "Medidas: 120 cm alto x 120 cm largo x 50 cm fondo",
-    "100% madera de pino",
-    "2 puertas con colgadores metálicos",
-    "Cajones con jaladeras metálicas",
-    "Ruedas para fácil desplazamiento"
-   ],
-   "imagenes": [
-    "imgs/comoda_xalapa-1.jpg",
-    "imgs/comoda_xalapa-2.jpg",
-    "imgs/comoda_xalapa-3.jpg"
-   ],
-   "destacado": false,
-   "visible": true,
-   "sku": "comoda_xalapa"
-  },
-  {
-   "id": "ropero_gala_corredizo",
-   "nombre": "Ropero Gala Corredizo",
-   "precio": 8900,
-   "categoria": "Roperos y Cómodas",
-   "descripcion": "Ropero Gala fabricado en madera de pino. Parte superior con 3 puertas abatibles; parte media con 2 puertas corredizas con paneles verticales estilo tablero para zona de colgar y puerta derecha con espejo y entrepaños; parte inferior con 2 puertas laterales y 2 cajones al centro. Disponible en varios colores.",
-   "caracteristicas": [
-    "Medidas: 2.04 m alto x 1.52 m largo x 57 cm fondo",
-    "Estructura de madera de pino",
-    "2 puertas corredizas con zona para colgar",
-    "Puerta con espejo y entrepaños",
-    "Maletero superior de 3 puertas",
-    "2 puertas inferiores y 2 cajones",
-    "Disponible en varios colores"
-   ],
-   "imagenes": [
-    "imgs/ropero_gala_corredizo-1.jpg",
-    "imgs/ropero_gala_corredizo-2.jpg",
-    "imgs/ropero_gala_corredizo-3.jpg"
-   ],
-   "destacado": false,
-   "visible": true,
-   "sku": "ropero_gala_corredizo"
-  },
-  {
-   "id": "sillon_mickey",
-   "nombre": "Sillón Mickey",
-   "precio": 2300,
-   "categoria": "Sillones",
-   "descripcion": "Sillón Mickey para 1 persona, de diseño acogedor. Respaldo alto y envolvente con detalles capitonados y laterales ligeramente curveados, asiento de cojín acolchonado de perfil redondeado, reposabrazos compactos ligeramente inclinados hacia afuera y patas de madera de pino para mayor resistencia.",
-   "caracteristicas": [
-    "Medidas: 63 cm ancho x 69 cm fondo x 86 cm alto",
-    "Respaldo alto capitonado",
-    "Asiento acolchonado",
-    "Reposabrazos compactos",
-    "Patas de madera de pino"
-   ],
-   "imagenes": [
-    "imgs/sillon_mickey-1.jpg",
-    "imgs/sillon_mickey-2.jpg",
-    "imgs/sillon_mickey-3.jpg"
-   ],
-   "destacado": false,
-   "visible": true,
-   "sku": "sillon_mickey"
-  },
-  {
-   "id": "ropero_percha",
-   "nombre": "Ropero Percha",
-   "precio": 6900,
-   "categoria": "Roperos y Cómodas",
-   "descripcion": "Ropero Percha fabricado 100% en madera de pino y MDF para un acabado elegante. Módulo izquierdo con 2 puertas abatibles con espacio para colgar y 4 cajones; módulo derecho con puerta de espejo completo, entrepaños y 1 cajón. Terminado en poliuretano de gran calidad.",
-   "caracteristicas": [
-    "Medidas: 180 cm alto x 118 cm largo x 50 cm fondo",
-    "Madera de pino y MDF",
-    "2 puertas abatibles con zona para colgar",
-    "Puerta con espejo de cuerpo completo y entrepaños",
-    "5 cajones",
-    "Acabado en poliuretano"
-   ],
-   "imagenes": [
-    "imgs/ropero_percha-1.jpg",
-    "imgs/ropero_percha-2.jpg",
-    "imgs/ropero_percha-3.jpg"
-   ],
-   "destacado": false,
-   "visible": true,
-   "sku": "ropero_percha"
-  },
-  {
-   "id": "sala_karla",
-   "nombre": "Sala Karla",
-   "precio": 13900,
-   "categoria": "Salas",
-   "descripcion": "Sala Karla conformada por 3 piezas (sofá, loveseat e individual), acolchonadas para máxima comodidad en el uso diario. Reposabrazos acolchonados e incluye 6 cojines.",
-   "caracteristicas": [
-    "Individual: 90 cm largo x 84 cm fondo x 74 cm alto",
-    "Loveseat: 1.35 m largo x 84 cm fondo x 74 cm alto",
-    "Sofá: 1.90 m largo x 84 cm fondo x 74 cm alto",
-    "Reposabrazos acolchonados",
-    "Incluye 6 cojines",
-    "Patas cromadas"
-   ],
-   "imagenes": [
-    "imgs/sala_karla-1.jpg"
-   ],
-   "destacado": false,
-   "visible": true,
-   "sku": "sala_karla"
-  },
-  {
-   "id": "sala_rosario",
-   "nombre": "Sala Rosario",
-   "precio": 10900,
-   "categoria": "Salas",
-   "descripcion": "Sala Rosario de estilo clásico, conformada por 3 piezas (sofá, loveseat e individual). Tapizado en tela color vino combinada con tapiz rayado en tonos dorados, brazos redondeados y asientos acolchonados para máxima comodidad en el uso diario. Incluye cojines decorativos a juego.",
-   "caracteristicas": [
-    "Juego de 3 piezas: sofá, loveseat e individual",
-    "Tela color vino con tapiz rayado dorado",
-    "Brazos redondeados",
-    "Asientos acolchonados",
-    "Cojines decorativos incluidos"
-   ],
-   "imagenes": [
-    "imgs/sala_rosario-1.jpg",
-    "imgs/sala_rosario-2.jpg",
-    "imgs/sala_rosario-3.jpg"
-   ],
-   "destacado": false,
-   "visible": true,
-   "sku": "sala_rosario"
-  },
-  {
-   "id": "sofacama_oslo",
-   "nombre": "Sofacama Oslo Base Madera",
-   "precio": 6900,
-   "categoria": "Sofacamas",
-   "descripcion": "Sofacama Oslo con superficie acolchonada y acabado capitonado en respaldo y asiento, sin reposabrazos laterales. Base fabricada 100% en madera de pino para mayor resistencia. Disponible en varios colores.",
-   "caracteristicas": [
-    "Medidas: 1.80 m largo (acostado) x 1.25 m fondo x 1.0 m alto",
-    "Se convierte en cama",
-    "Acabado capitonado",
-    "Base 100% madera de pino",
-    "Disponible en varios colores"
-   ],
-   "imagenes": [
-    "imgs/sofacama_oslo-1.jpg",
-    "imgs/sofacama_oslo-2.jpg",
-    "imgs/sofacama_oslo-3.jpg"
-   ],
-   "destacado": false,
-   "visible": true,
-   "sku": "sofacama_oslo"
-  },
-  {
-   "id": "sofacama_portavasos",
-   "nombre": "Sofacama Módulo Portavasos",
-   "precio": 7900,
-   "categoria": "Sofacamas",
-   "descripcion": "Sofacama acolchonado con acabado capitonado. Su zona media abatible revela un módulo portavasos ideal para 2 personas. Respaldo y asiento acolchonados para brindar la mayor comodidad posible.",
-   "caracteristicas": [
-    "Medidas: 1.80 m largo (acostado) x 1.25 m fondo x 1.0 m alto",
-    "Se convierte en cama",
-    "Módulo central abatible con portavasos para 2",
-    "Acabado capitonado",
-    "Base de madera"
-   ],
-   "imagenes": [
-    "imgs/sofacama_portavasos-1.jpg",
-    "imgs/sofacama_portavasos-2.jpg",
-    "imgs/sofacama_portavasos-3.jpg",
-    "imgs/sofacama_portavasos-4.jpg"
-   ],
-   "destacado": false,
-   "visible": true,
-   "sku": "sofacama_portavasos"
-  },
-  {
-   "id": "colchon_cozumel_mat",
-   "nombre": "Colchón Cozumel Matrimonial",
-   "precio": 4900,
-   "categoria": "Colchones",
-   "descripcion": "Colchón Cozumel con colchoneta superior tipo pillow top y tapiz acolchado, para un descanso suave y cómodo todos los días. Medidas matrimonial: 135 cm de ancho × 190 cm de largo × 30 cm de altura.",
-   "caracteristicas": [
-    "Tamaño Matrimonial",
-    "Ancho: 135 cm",
-    "Largo: 190 cm",
-    "Altura: 30 cm",
-    "Colchoneta superior pillow top",
-    "Tapiz acolchado"
-   ],
-   "imagenes": [
-    "imgs/colchon_cozumel-1.jpg"
-   ],
-   "destacado": false,
-   "visible": true,
-   "sku": "colchon_cozumel_mat"
-  },
-  {
-   "id": "colchon_cozumel_ind",
-   "nombre": "Colchón Cozumel Individual",
-   "precio": 4500,
-   "categoria": "Colchones",
-   "descripcion": "Colchón Cozumel con colchoneta superior tipo pillow top y tapiz acolchado, para un descanso suave y cómodo todos los días. Medidas individual: 100 cm de ancho × 190 cm de largo × 30 cm de altura.",
-   "caracteristicas": [
-    "Tamaño Individual",
-    "Ancho: 100 cm",
-    "Largo: 190 cm",
-    "Altura: 30 cm",
-    "Colchoneta superior pillow top",
-    "Tapiz acolchado"
-   ],
-   "imagenes": [
-    "imgs/colchon_cozumel-1.jpg"
-   ],
-   "destacado": false,
-   "visible": true,
-   "sku": "colchon_cozumel_ind"
-  },
-  {
-   "id": "colchon_surprising_relax_mat",
-   "nombre": "Colchón Surprising Relax Matrimonial",
-   "precio": 6900,
-   "categoria": "Colchones",
-   "descripcion": "Colchón Surprising Relax con sistema de descanso High Resistance: avanzado sistema Carreiro elaborado con las materias primas más selectas. Medidas matrimonial: 135 cm de ancho × 190 cm de largo × 30 cm de altura.",
-   "caracteristicas": [
-    "Tamaño Matrimonial",
-    "Ancho: 135 cm",
-    "Largo: 190 cm",
-    "Altura: 30 cm",
-    "Sistema de descanso High Resistance",
-    "Sistema Carreiro con materias primas selectas"
-   ],
-   "imagenes": [
-    "imgs/colchon_surprising_relax-1.jpg"
-   ],
-   "destacado": true,
-   "visible": true,
-   "sku": "colchon_surprising_relax_mat"
-  },
-  {
-   "id": "colchon_surprising_relax_king",
-   "nombre": "Colchón Surprising Relax King Size",
-   "precio": 8900,
-   "categoria": "Colchones",
-   "descripcion": "Colchón Surprising Relax con sistema de descanso High Resistance: avanzado sistema Carreiro elaborado con las materias primas más selectas. Medidas king size: 190 cm de ancho × 190 cm de largo × 30 cm de altura.",
-   "caracteristicas": [
-    "Tamaño King Size",
-    "Ancho: 190 cm",
-    "Largo: 190 cm",
-    "Altura: 30 cm",
-    "Sistema de descanso High Resistance",
-    "Sistema Carreiro con materias primas selectas"
-   ],
-   "imagenes": [
-    "imgs/colchon_surprising_relax-1.jpg"
-   ],
-   "destacado": false,
-   "visible": true,
-   "sku": "colchon_surprising_relax_king"
-  },
-  {
-   "id": "colchon_super_europeo_mat",
-   "nombre": "Colchón Súper Europeo Matrimonial",
-   "precio": 6900,
-   "categoria": "Colchones",
-   "descripcion": "Colchón Súper Europeo con tecnología Continuity Coil: sistema de soporte a base de resorte continuo, doble colchoneta y confort suave. Medidas matrimonial: 135 cm de ancho × 190 cm de largo × 32 cm de altura.",
-   "caracteristicas": [
-    "Tamaño Matrimonial",
-    "Ancho: 135 cm",
-    "Largo: 190 cm",
-    "Altura: 32 cm",
-    "Tecnología Continuity Coil",
-    "Resorte continuo",
-    "Doble colchoneta",
-    "Confort suave"
-   ],
-   "imagenes": [
-    "imgs/colchon_super_europeo-1.jpg"
-   ],
-   "destacado": false,
-   "visible": true,
-   "sku": "colchon_super_europeo_mat"
-  },
-  {
-   "id": "colchon_super_europeo_ind",
-   "nombre": "Colchón Súper Europeo Individual",
-   "precio": 5400,
-   "categoria": "Colchones",
-   "descripcion": "Colchón Súper Europeo con tecnología Continuity Coil: sistema de soporte a base de resorte continuo, doble colchoneta y confort suave. Medidas individual: 100 cm de ancho × 190 cm de largo × 32 cm de altura.",
-   "caracteristicas": [
-    "Tamaño Individual",
-    "Ancho: 100 cm",
-    "Largo: 190 cm",
-    "Altura: 32 cm",
-    "Tecnología Continuity Coil",
-    "Resorte continuo",
-    "Doble colchoneta",
-    "Confort suave"
-   ],
-   "imagenes": [
-    "imgs/colchon_super_europeo-1.jpg"
-   ],
-   "destacado": false,
-   "visible": true,
-   "sku": "colchon_super_europeo_ind"
-  },
-  {
-   "id": "colchon_super_europeo_king",
-   "nombre": "Colchón Súper Europeo King Size",
-   "precio": 9500,
-   "categoria": "Colchones",
-   "descripcion": "Colchón Súper Europeo con tecnología Continuity Coil: sistema de soporte a base de resorte continuo, doble colchoneta y confort suave. Medidas king size: 190 cm de ancho × 190 cm de largo × 32 cm de altura.",
-   "caracteristicas": [
-    "Tamaño King Size",
-    "Ancho: 190 cm",
-    "Largo: 190 cm",
-    "Altura: 32 cm",
-    "Tecnología Continuity Coil",
-    "Resorte continuo",
-    "Doble colchoneta",
-    "Confort suave"
-   ],
-   "imagenes": [
-    "imgs/colchon_super_europeo-1.jpg"
-   ],
-   "destacado": false,
-   "visible": true,
-   "sku": "colchon_super_europeo_king"
-  },
-  {
-   "id": "colchon_extra_cardenal_mat",
-   "nombre": "Colchón Extra Cardenal Matrimonial",
-   "precio": 7900,
-   "categoria": "Colchones",
-   "descripcion": "Colchón Extra Cardenal con sistema de descanso High Resistance: avanzado sistema Carreiro con las materias primas más selectas, el más alto de la línea (34 cm). Medidas matrimonial: 135 cm de ancho × 190 cm de largo × 34 cm de altura.",
-   "caracteristicas": [
-    "Tamaño Matrimonial",
-    "Ancho: 135 cm",
-    "Largo: 190 cm",
-    "Altura: 34 cm",
-    "Sistema de descanso High Resistance",
-    "Sistema Carreiro con materias primas selectas"
-   ],
-   "imagenes": [
-    "imgs/colchon_extra_cardenal-1.jpg"
-   ],
-   "destacado": false,
-   "visible": true,
-   "sku": "colchon_extra_cardenal_mat"
-  },
-  {
-   "id": "colchon_extra_cardenal_ind",
-   "nombre": "Colchón Extra Cardenal Individual",
-   "precio": 5900,
-   "categoria": "Colchones",
-   "descripcion": "Colchón Extra Cardenal con sistema de descanso High Resistance: avanzado sistema Carreiro con las materias primas más selectas, el más alto de la línea (34 cm). Medidas individual: 100 cm de ancho × 190 cm de largo × 34 cm de altura.",
-   "caracteristicas": [
-    "Tamaño Individual",
-    "Ancho: 100 cm",
-    "Largo: 190 cm",
-    "Altura: 34 cm",
-    "Sistema de descanso High Resistance",
-    "Sistema Carreiro con materias primas selectas"
-   ],
-   "imagenes": [
-    "imgs/colchon_extra_cardenal-1.jpg"
-   ],
-   "destacado": false,
-   "visible": true,
-   "sku": "colchon_extra_cardenal_ind"
-  },
-  {
-   "id": "sala_winners",
-   "nombre": "Sala Winners",
-   "precio": 12900,
-   "categoria": "Salas",
-   "descripcion": "Sala Winners de 3 piezas (sofá, loveseat e individual). Respaldos capitonados en tela color naranja combinada con tapiz café en brazos y base, para darle un toque moderno y llamativo a tu sala.",
-   "caracteristicas": [
-    "Juego de 3 piezas: sofá, loveseat e individual",
-    "Respaldos capitonados",
-    "Tela naranja combinada con tapiz café",
-    "Brazos acolchonados"
-   ],
-   "imagenes": [
-    "imgs/sala_winners-1.jpg"
-   ],
-   "destacado": false,
-   "visible": true,
-   "sku": "sala_winners"
-  },
-  {
-   "id": "sala_arizona",
-   "nombre": "Sala Arizona",
-   "precio": 16900,
-   "categoria": "Salas",
-   "descripcion": "Sala Arizona de 3 piezas (sofá, loveseat e individual). Respaldos y asientos acolchonados en tela color arena, combinada con tapiz café en brazos laterales y base. Brazos amplios y mullidos para un descanso cómodo todos los días.",
-   "caracteristicas": [
-    "Juego de 3 piezas: sofá, loveseat e individual",
-    "Tela color arena con tapiz café",
-    "Respaldos acolchonados tipo capitonado",
-    "Brazos amplios y mullidos"
-   ],
-   "imagenes": [
-    "imgs/sala_arizona-1.jpg"
-   ],
-   "destacado": false,
-   "visible": true,
-   "sku": "sala_arizona"
-  },
-  {
-   "id": "sala_paulina",
-   "nombre": "Sala Paulina",
-   "precio": 13900,
-   "categoria": "Salas",
-   "descripcion": "Sala Paulina de 3 piezas (sofá, loveseat e individual). Tapizada en tela color crema con brazos redondeados y cordón decorativo en la base, acompañada de cojines con estampado de rombos en tonos tierra.",
-   "caracteristicas": [
-    "Juego de 3 piezas: sofá, loveseat e individual",
-    "Tela color crema",
-    "Brazos redondeados",
-    "Cojines decorativos incluidos",
-    "Detalle de cordón en la base"
-   ],
-   "imagenes": [
-    "imgs/sala_paulina-1.jpg"
-   ],
-   "destacado": false,
-   "visible": true,
-   "sku": "sala_paulina"
-  },
-  {
-   "id": "sala_xcaret",
-   "nombre": "Sala Xcaret",
-   "precio": 18900,
-   "categoria": "Salas",
-   "descripcion": "Sala Xcaret de 3 piezas (sofá, loveseat e individual). Tapizada en tela color chocolate con detalles en naranja terracota, brazos amplios y redondeados, asientos con cojín y patas metálicas. Incluye cojines decorativos a juego.",
-   "caracteristicas": [
-    "Juego de 3 piezas: sofá, loveseat e individual",
-    "Tela color chocolate con detalles en naranja",
-    "Brazos amplios y redondeados",
-    "Patas metálicas",
-    "Cojines decorativos incluidos"
-   ],
-   "imagenes": [
-    "imgs/sala_xcaret-1.jpg",
-    "imgs/sala_xcaret-2.jpg"
-   ],
-   "destacado": false,
-   "visible": true,
-   "sku": "sala_xcaret"
-  },
-  {
-   "id": "sala_angy",
-   "nombre": "Sala Angy",
-   "precio": 11900,
-   "categoria": "Salas",
-   "descripcion": "Sala Angy de 3 piezas (sofá, loveseat e individual). Asientos y respaldos en tela jacquard con rayas en tonos turquesa y beige, combinada con tela negra en brazos y base. Detalles en madera en los frentes de los brazos y en la base.",
-   "caracteristicas": [
-    "Juego de 3 piezas: sofá, loveseat e individual",
-    "Tela jacquard turquesa con rayas beige",
-    "Tela negra en brazos y base",
-    "Detalles en madera",
-    "Brazos redondeados"
-   ],
-   "imagenes": [
-    "imgs/sala_angy-1.jpg"
-   ],
-   "destacado": false,
-   "visible": true,
-   "sku": "sala_angy"
-  },
-  {
-   "id": "sala_copenhague",
-   "nombre": "Sala Copenhague",
-   "precio": 13400,
-   "categoria": "Salas",
-   "descripcion": "Sala Copenhague de 3 piezas (sofá, loveseat e individual). Tapizada en tela color café con franjas doradas en respaldos y asientos, brazos amplios y redondeados, con detalles tallados en madera en los frentes y la base.",
-   "caracteristicas": [
-    "Juego de 3 piezas: sofá, loveseat e individual",
-    "Tela café con franjas doradas",
-    "Brazos amplios y redondeados",
-    "Detalles tallados en madera"
-   ],
-   "imagenes": [
-    "imgs/sala_copenhague-1.jpg"
-   ],
-   "destacado": false,
-   "visible": true,
-   "sku": "sala_copenhague"
-  },
-  {
-   "id": "sala_texas",
-   "nombre": "Sala Texas",
-   "precio": 13900,
-   "categoria": "Salas",
-   "descripcion": "Sala Texas de 3 piezas (sofá, loveseat e individual). Tapizada en tela jacquard color champaña con rayas y relieve, respaldos y brazos abullonados, combinada con tela lisa dorada en laterales y base. Detalles en madera en los brazos.",
-   "caracteristicas": [
-    "Juego de 3 piezas: sofá, loveseat e individual",
-    "Tela jacquard color champaña con rayas",
-    "Respaldos y brazos abullonados",
-    "Tela lisa dorada en laterales y base",
-    "Detalles en madera"
-   ],
-   "imagenes": [
-    "imgs/sala_texas-1.jpg"
-   ],
-   "destacado": false,
-   "visible": true,
-   "sku": "sala_texas"
-  },
-  {
-   "id": "sala_ivonne",
-   "nombre": "Sala Ivonne",
-   "precio": 11900,
-   "categoria": "Salas",
-   "descripcion": "Sala Ivonne esquinera en forma de L, con chaise longue. Tapizada en tela color chocolate con costuras decorativas en contraste, respaldos con cojines y brazos rectos. Incluye cojines decorativos con estampado de círculos en tonos naranja, turquesa y café.",
-   "caracteristicas": [
-    "Sala esquinera en L con chaise longue",
-    "Tela color chocolate con costura decorativa",
-    "Respaldo con cojines",
-    "Brazos rectos",
-    "Cojines decorativos incluidos"
-   ],
-   "imagenes": [
-    "imgs/sala_ivonne-1.jpg"
-   ],
-   "destacado": false,
-   "visible": true,
-   "sku": "sala_ivonne"
-  },
-  {
-   "id": "sala_melani",
-   "nombre": "Sala Melani",
-   "precio": 21900,
-   "categoria": "Salas",
-   "descripcion": "Sala Melani de 3 piezas (sofá, loveseat e individual) de estilo clásico. Tapizada en tela jacquard de rayas con motivos florales en tonos verde suave, beige y dorado, con brazos enrollados, cordón decorativo en la base y cojines con fleco y borlas a juego.",
-   "caracteristicas": [
-    "Juego de 3 piezas: sofá, loveseat e individual",
-    "Estilo clásico",
-    "Tela jacquard de rayas con motivos florales",
-    "Brazos enrollados",
-    "Cordón decorativo en la base",
-    "Cojines con fleco y borlas incluidos"
-   ],
-   "imagenes": [
-    "imgs/sala_melani-1.jpg"
-   ],
-   "destacado": false,
-   "visible": true,
-   "sku": "sala_melani"
-  },
-  {
-   "id": "sala_paola",
-   "nombre": "Sala Paola",
-   "precio": 12900,
-   "categoria": "Salas",
-   "descripcion": "Sala Paola esquinera modular con mesa de esquina y mesa de centro triangular. Asientos y respaldos en tela aterciopelada color naranja terracota, combinada con tapiz café oscuro con costuras decorativas en contraste. Incluye cojines decorativos.",
-   "caracteristicas": [
-    "Sala esquinera modular",
-    "Mesa de esquina y mesa de centro triangular",
-    "Tela aterciopelada naranja con tapiz café oscuro",
-    "Costuras decorativas en contraste",
-    "Cojines decorativos incluidos"
-   ],
-   "imagenes": [
-    "imgs/sala_paola-1.jpg"
-   ],
-   "destacado": false,
-   "visible": true,
-   "sku": "sala_paola"
-  },
-  {
-   "id": "sala_daniela",
-   "nombre": "Sala Daniela",
-   "precio": 24900,
-   "categoria": "Salas",
-   "descripcion": "Sala Daniela de 3 piezas (sofá, loveseat e individual). Respaldos, asientos y brazos acolchonados en tela estampada de cuadros en tonos café y arena, combinada con tapiz color vino en laterales y base, con patas metálicas cromadas. Los muebles de decoración que aparecen en la foto no están incluidos.",
-   "caracteristicas": [
-    "Juego de 3 piezas: sofá, loveseat e individual",
-    "Tela estampada de cuadros en tonos café y arena",
-    "Tapiz color vino en laterales y base",
-    "Patas metálicas cromadas",
-    "Brazos y respaldos acolchonados"
-   ],
-   "imagenes": [
-    "imgs/sala_daniela-1.jpg"
-   ],
-   "destacado": false,
-   "visible": true,
-   "sku": "sala_daniela"
-  },
-  {
-   "id": "sala_venecia",
-   "nombre": "Sala Venecia",
-   "precio": 14900,
-   "categoria": "Salas",
-   "descripcion": "Sala Venecia de 3 piezas (sofá, loveseat e individual) de estilo clásico. Tapizada en tela jacquard con rayas y motivos florales en tonos azul grisáceo, gris y dorado, con respaldos y brazos abullonados, combinada con tela lisa verde olivo en laterales. Los muebles de decoración que aparecen en la foto no están incluidos.",
-   "caracteristicas": [
-    "Juego de 3 piezas: sofá, loveseat e individual",
-    "Estilo clásico",
-    "Tela jacquard con rayas y motivos florales",
-    "Respaldos y brazos abullonados",
-    "Tela lisa verde olivo en laterales"
-   ],
-   "imagenes": [
-    "imgs/sala_venecia-1.jpg"
-   ],
-   "destacado": false,
-   "visible": true,
-   "sku": "sala_venecia"
-  },
-  {
-   "id": "sala_vallarta",
-   "nombre": "Sala Vallarta",
-   "precio": 12900,
-   "categoria": "Salas",
-   "descripcion": "Sala Vallarta de 3 piezas (sofá, loveseat e individual). Respaldos y asientos abullonados en tela jacquard café con motivos dorados, combinada con tela color miel en brazos, laterales y base, con cordón decorativo. Los muebles de decoración que aparecen en la foto no están incluidos.",
-   "caracteristicas": [
-    "Juego de 3 piezas: sofá, loveseat e individual",
-    "Tela jacquard café con motivos dorados",
-    "Tela color miel en brazos y base",
-    "Cordón decorativo en la base",
-    "Respaldos y brazos abullonados"
-   ],
-   "imagenes": [
-    "imgs/sala_vallarta-1.jpg"
-   ],
-   "destacado": false,
-   "visible": true,
-   "sku": "sala_vallarta"
-  },
-  {
-   "id": "sala_alexa",
-   "nombre": "Sala Alexa",
-   "precio": 15900,
-   "categoria": "Salas",
-   "descripcion": "Sala Alexa de 3 piezas (sofá, loveseat e individual) de líneas modernas. Tapizada en tela color arena con textura tejida, brazos anchos y rectos, con cojines de respaldo estampados en tonos turquesa y gris y cojines decorativos lisos a juego. Los muebles de decoración que aparecen en la foto no están incluidos.",
-   "caracteristicas": [
-    "Juego de 3 piezas: sofá, loveseat e individual",
-    "Líneas modernas",
-    "Tela color arena con textura tejida",
-    "Brazos anchos y rectos",
-    "Cojines de respaldo estampados y cojines decorativos incluidos"
-   ],
-   "imagenes": [
-    "imgs/sala_alexa-1.jpg"
-   ],
-   "destacado": false,
-   "visible": true,
-   "sku": "sala_alexa"
-  },
-  {
-   "id": "sala_marbella",
-   "nombre": "Sala Marbella",
-   "precio": 13900,
-   "categoria": "Salas",
-   "descripcion": "Sala Marbella de 3 piezas (sofá, loveseat e individual). Respaldos y asientos en tela jacquard de rayas color champaña y café, combinada con tela chenille café chocolate en brazos, laterales y base, con detalle decorativo en la base y patas de madera. Los muebles de decoración que aparecen en la segunda foto no están incluidos.",
-   "caracteristicas": [
-    "Juego de 3 piezas: sofá, loveseat e individual",
-    "Tela jacquard de rayas champaña y café",
-    "Tela chenille café chocolate en laterales y base",
-    "Brazos redondeados",
-    "Patas de madera"
-   ],
-   "imagenes": [
-    "imgs/sala_marbella-1.jpg",
-    "imgs/sala_marbella-2.jpg"
-   ],
-   "destacado": false,
-   "visible": true,
-   "sku": "sala_marbella"
-  },
-  {
-   "id": "sala_tashiro",
-   "nombre": "Sala Tashiro",
-   "precio": 12900,
-   "categoria": "Salas",
-   "descripcion": "Sala Tashiro de 3 piezas (sofá, loveseat e individual). Respaldos y asientos acolchonados en tela de rayas color crema y champaña, combinada con tela tejida color arena en brazos, laterales y base, con molduras decorativas de madera. Los muebles de decoración que aparecen en la segunda foto no están incluidos.",
-   "caracteristicas": [
-    "Juego de 3 piezas: sofá, loveseat e individual",
-    "Tela de rayas color crema y champaña",
-    "Tela tejida color arena en laterales y base",
-    "Molduras decorativas de madera",
-    "Respaldos y asientos acolchonados"
-   ],
-   "imagenes": [
-    "imgs/sala_tashiro-1.jpg",
-    "imgs/sala_tashiro-2.jpg"
-   ],
-   "destacado": false,
-   "visible": true,
-   "sku": "sala_tashiro"
-  },
-  {
-   "id": "sala_modular_alondra",
-   "nombre": "Sala Modular Alondra",
-   "precio": 13900,
-   "categoria": "Salas",
-   "descripcion": "Sala modular esquinera Alondra, de módulos que se acomodan en L. Tapizada en tela color naranja terracota con brazos enrollados, cordón y cenefa decorativa en la base, y cojines de respaldo con estampado ondulado en tonos naranja, arena y verde olivo. Los muebles de decoración que aparecen en la segunda foto no están incluidos.",
-   "caracteristicas": [
-    "Sala esquinera modular en L",
-    "Tela color naranja terracota",
-    "Brazos enrollados",
-    "Cenefa y cordón decorativo en la base",
-    "Cojines de respaldo estampados incluidos"
-   ],
-   "imagenes": [
-    "imgs/sala_modular_alondra-1.jpg",
-    "imgs/sala_modular_alondra-2.jpg"
-   ],
-   "destacado": false,
-   "visible": true,
-   "sku": "sala_modular_alondra"
-  },
-  {
-   "id": "sala_modular_yaqui",
-   "nombre": "Sala Modular Yaqui",
-   "precio": 13900,
-   "categoria": "Salas",
-   "descripcion": "Sala modular esquinera Yaqui, de tres módulos que se acomodan en L. Respaldos y asientos capitonados en tela aterciopelada color naranja, combinada con tapiz café en brazos y base, con cojines decorativos a juego.",
-   "caracteristicas": [
-    "Sala esquinera modular de 3 módulos",
-    "Tela aterciopelada naranja con tapiz café",
-    "Respaldos capitonados",
-    "Brazos redondeados",
-    "Cojines decorativos incluidos"
-   ],
-   "imagenes": [
-    "imgs/sala_modular_yaqui-1.jpg"
-   ],
-   "destacado": false,
-   "visible": true,
-   "sku": "sala_modular_yaqui"
-  },
-  {
-   "id": "sala_antara",
-   "nombre": "Sala Antara",
-   "precio": 10900,
-   "categoria": "Salas",
-   "descripcion": "Sala Antara de líneas modernas, conformada por sofá, loveseat y taburete (puff). Asientos y respaldos en tela estampada con letras en tonos azul, café y arena, combinada con tela tejida color gris arena en brazos, laterales y base.",
-   "caracteristicas": [
-    "Juego de 3 piezas: sofá, loveseat y taburete",
-    "Líneas modernas",
-    "Tela estampada en tonos azul, café y arena",
-    "Tela tejida gris arena en brazos y base",
-    "Brazos anchos y redondeados"
-   ],
-   "imagenes": [
-    "imgs/sala_antara-1.jpg"
-   ],
-   "destacado": false,
-   "visible": true,
-   "sku": "sala_antara"
-  },
-  {
-   "id": "sala_kansas",
-   "nombre": "Sala Kansas",
-   "precio": 16900,
-   "categoria": "Salas",
-   "descripcion": "Sala Kansas de 3 piezas (sofá, loveseat e individual) de líneas modernas. Tapizada en tela color taupe con textura tejida, respaldos capitonados y brazos anchos acolchonados, con cojines decorativos estampados en tonos rojo y gris. Los muebles de decoración que aparecen en la foto no están incluidos.",
-   "caracteristicas": [
-    "Juego de 3 piezas: sofá, loveseat e individual",
-    "Líneas modernas",
-    "Tela color taupe con textura tejida",
-    "Respaldos capitonados",
-    "Brazos anchos acolchonados",
-    "Cojines decorativos estampados incluidos"
-   ],
-   "imagenes": [
-    "imgs/sala_kansas-1.jpg"
-   ],
-   "destacado": false,
-   "visible": true,
-   "sku": "sala_kansas"
-  },
-  {
-   "id": "sala_liz",
-   "nombre": "Sala Liz",
-   "precio": 16900,
-   "categoria": "Salas",
-   "descripcion": "Sala Liz de 3 piezas (sofá, loveseat e individual). Asientos y respaldos en tela de rayas color crema y azul marino, combinada con tela tejida azul marino en brazos y laterales, con brazos redondeados y cojines con fleco y borlas a juego. Los muebles de decoración que aparecen en la foto no están incluidos.",
-   "caracteristicas": [
-    "Juego de 3 piezas: sofá, loveseat e individual",
-    "Tela de rayas crema y azul marino",
-    "Tela tejida azul marino en brazos y laterales",
-    "Brazos redondeados",
-    "Cojines con fleco y borlas incluidos"
-   ],
-   "imagenes": [
-    "imgs/sala_liz-1.jpg"
-   ],
-   "destacado": false,
-   "visible": true,
-   "sku": "sala_liz"
-  },
-  {
-   "id": "sala_montse",
-   "nombre": "Sala Montse",
-   "precio": 16900,
-   "categoria": "Salas",
-   "descripcion": "Sala Montse de 3 piezas (sofá, loveseat e individual) de estilo clásico. Respaldos y asientos en tela jacquard de rayas en tonos dorado y rojizo, combinada con tela chenille color rojo en brazos, laterales y base, con molduras talladas en madera. Los muebles de decoración que aparecen en la segunda foto no están incluidos.",
-   "caracteristicas": [
-    "Juego de 3 piezas: sofá, loveseat e individual",
-    "Estilo clásico",
-    "Tela jacquard de rayas dorado y rojizo",
-    "Tela chenille roja en brazos y base",
-    "Molduras talladas en madera"
-   ],
-   "imagenes": [
-    "imgs/sala_montse-1.jpg",
-    "imgs/sala_montse-2.jpg"
-   ],
-   "destacado": false,
-   "visible": true,
-   "sku": "sala_montse"
-  },
-  {
-   "id": "sala_jessi",
-   "nombre": "Sala Jessi",
-   "precio": 10900,
-   "categoria": "Salas",
-   "descripcion": "Sala Jessi de 3 piezas (sofá, loveseat e individual) de estilo clásico. Respaldos y asientos en tela jacquard de rayas en tonos cobre y dorado, combinada con tela chenille color terracota en brazos, laterales y base, con molduras de madera. Los muebles de decoración que aparecen en la foto no están incluidos.",
-   "caracteristicas": [
-    "Juego de 3 piezas: sofá, loveseat e individual",
-    "Estilo clásico",
-    "Tela jacquard de rayas cobre y dorado",
-    "Tela chenille color terracota en brazos y base",
-    "Molduras de madera"
-   ],
-   "imagenes": [
-    "imgs/sala_jessi-1.jpg"
-   ],
-   "destacado": false,
-   "visible": true,
-   "sku": "sala_jessi"
-  },
-  {
-   "id": "sala_karina",
-   "nombre": "Sala Karina",
-   "precio": 14900,
-   "categoria": "Salas",
-   "descripcion": "Sala Karina de 3 piezas (sofá, loveseat e individual) de estilo clásico. Tapizada en tela chenille color café chocolate con brazos enrollados acolchonados, asientos en tela jacquard de rayas con motivos florales en tonos dorado y rojizo, cenefa decorativa en la base y cojines con fleco a juego. Los muebles de decoración que aparecen en la foto no están incluidos.",
-   "caracteristicas": [
-    "Juego de 3 piezas: sofá, loveseat e individual",
-    "Estilo clásico",
-    "Tela chenille café chocolate",
-    "Asientos en tela jacquard de rayas florales",
-    "Brazos enrollados acolchonados",
-    "Cojines con fleco incluidos"
-   ],
-   "imagenes": [
-    "imgs/sala_karina-1.jpg"
-   ],
-   "destacado": false,
-   "visible": true,
-   "sku": "sala_karina"
-  },
-  {
-   "id": "sala_nivada",
-   "nombre": "Sala Nivada",
-   "precio": 16900,
-   "categoria": "Salas",
-   "descripcion": "Sala Nivada de 3 piezas (sofá, loveseat e individual) de líneas modernas. Asientos y respaldos en tela color naranja terracota, combinada con tapiz café en brazos y base, patas metálicas cromadas y cojines decorativos estampados en tonos azul, naranja y café. Los muebles de decoración que aparecen en la segunda foto no están incluidos.",
-   "caracteristicas": [
-    "Juego de 3 piezas: sofá, loveseat e individual",
-    "Líneas modernas",
-    "Tela naranja terracota con tapiz café",
-    "Patas metálicas cromadas",
-    "Cojines decorativos estampados incluidos"
-   ],
-   "imagenes": [
-    "imgs/sala_nivada-1.jpg",
-    "imgs/sala_nivada-2.jpg"
-   ],
-   "destacado": false,
-   "visible": true,
-   "sku": "sala_nivada"
-  },
-  {
-   "id": "sala_imperio",
-   "nombre": "Sala Imperio",
-   "precio": 16900,
-   "categoria": "Salas",
-   "descripcion": "Sala Imperio de 3 piezas (sofá, loveseat e individual) de estilo clásico. Respaldos y asientos en tela jacquard de rayas en tonos dorado y negro, combinada con tela chenille color café en brazos acolchonados, laterales y base, con molduras talladas en madera color caoba. Los muebles de decoración que aparecen en la segunda foto no están incluidos.",
-   "caracteristicas": [
-    "Juego de 3 piezas: sofá, loveseat e individual",
-    "Estilo clásico",
-    "Tela jacquard de rayas dorado y negro",
-    "Tela chenille café en brazos y base",
-    "Molduras talladas en madera color caoba"
-   ],
-   "imagenes": [
-    "imgs/sala_imperio-1.jpg",
-    "imgs/sala_imperio-2.jpg"
-   ],
-   "destacado": false,
-   "visible": true,
-   "sku": "sala_imperio"
-  },
-  {
-   "id": "sala_rustica",
-   "nombre": "Sala Rústica",
-   "precio": 12900,
-   "categoria": "Salas",
-   "descripcion": "Sala Rústica de estilo campestre, conformada por 2 sofás de dos plazas y 1 sillón individual. Estructura y brazos anchos de madera en tono natural, con asientos y respaldos acolchonados en tela color café. Los muebles de decoración que aparecen en la segunda foto no están incluidos.",
-   "caracteristicas": [
-    "Juego de 3 piezas: 2 sofás de dos plazas y 1 sillón individual",
-    "Estilo rústico",
-    "Estructura y brazos de madera color natural",
-    "Asientos y respaldos acolchonados en tela café",
-    "Brazos anchos"
-   ],
-   "imagenes": [
-    "imgs/sala_rustica-1.jpg",
-    "imgs/sala_rustica-2.jpg"
-   ],
-   "destacado": false,
-   "visible": true,
-   "sku": "sala_rustica"
-  },
-  {
-   "id": "sala_alondra",
-   "nombre": "Sala Alondra",
-   "precio": 13900,
-   "categoria": "Salas",
-   "descripcion": "Sala Alondra de 3 piezas (sofá, loveseat e individual). Tapizada en tela aterciopelada color café chocolate con brazos enrollados y acolchonados, cenefa decorativa en la base y cojines de respaldo con estampado de círculos en tonos turquesa y café. Los muebles de decoración que aparecen en la foto no están incluidos.",
-   "caracteristicas": [
-    "Juego de 3 piezas: sofá, loveseat e individual",
-    "Tela aterciopelada color café chocolate",
-    "Brazos enrollados acolchonados",
-    "Cenefa decorativa en la base",
-    "Cojines de respaldo estampados incluidos"
-   ],
-   "imagenes": [
-    "imgs/sala_alondra-1.jpg"
-   ],
-   "destacado": false,
-   "visible": true,
-   "sku": "sala_alondra"
-  },
-  {
-   "id": "comedor_florencia",
-   "nombre": "Comedor Florencia 6 Sillas",
-   "precio": 19900,
-   "categoria": "Comedores",
-   "descripcion": "Comedor Florencia con mesa rectangular de cubierta con chapa de parota y base de dos columnas, y 6 sillas tapizadas con respaldo capitonado y tachuelas metálicas decorativas. Disponible con tela en varios colores y madera en tonos nogal, chocolate y natural. Los muebles de decoración que aparecen en la segunda foto no están incluidos.",
-   "caracteristicas": [
-    "Mesa rectangular con cubierta con chapa de parota",
-    "Base de dos columnas",
-    "6 sillas tapizadas con respaldo capitonado",
-    "Tachuelas metálicas decorativas",
-    "Tela disponible en varios colores",
-    "Madera disponible en nogal, chocolate y natural"
-   ],
-   "imagenes": [
-    "imgs/comedor_florencia-1.jpg",
-    "imgs/comedor_florencia-2.jpg"
-   ],
-   "destacado": false,
-   "visible": true,
-   "sku": "comedor_florencia"
-  },
-  {
-   "id": "comedor_francia",
-   "nombre": "Comedor Francia 6 Sillas",
-   "precio": 22900,
-   "categoria": "Comedores",
-   "descripcion": "Comedor Francia con mesa rectangular de madera con cubierta en acomodo tipo espiga y 6 sillas tapizadas con respaldo acolchonado y estructura de madera. Disponible con tela en varios colores y madera en tonos nogal, chocolate y natural. Los muebles de decoración que aparecen en la segunda foto no están incluidos.",
-   "caracteristicas": [
-    "Mesa rectangular con cubierta de madera en acomodo tipo espiga",
-    "6 sillas tapizadas con estructura de madera",
-    "Respaldo acolchonado",
-    "Tela disponible en varios colores",
-    "Madera disponible en nogal, chocolate y natural"
-   ],
-   "imagenes": [
-    "imgs/comedor_francia-1.jpg",
-    "imgs/comedor_francia-2.jpg"
-   ],
-   "destacado": false,
-   "visible": true,
-   "sku": "comedor_francia"
-  },
-  {
-   "id": "comedor_uruapan",
-   "nombre": "Comedor Uruapan 6 Sillas",
-   "precio": 13900,
-   "categoria": "Comedores",
-   "descripcion": "Comedor Uruapan de estilo clásico, con mesa rectangular de madera de pino color nogal con patas torneadas y 6 sillas con respaldo calado y asiento tapizado. Los muebles de decoración que aparecen en la segunda foto no están incluidos.",
-   "caracteristicas": [
-    "Mesa rectangular con patas torneadas",
-    "6 sillas con respaldo calado",
-    "Asientos tapizados",
-    "Madera de pino",
-    "Acabado color nogal"
-   ],
-   "imagenes": [
-    "imgs/comedor_uruapan-1.jpg",
-    "imgs/comedor_uruapan-2.jpg"
-   ],
-   "destacado": false,
-   "visible": true,
-   "sku": "comedor_uruapan"
-  },
-  {
-   "id": "comedor_andalucia",
-   "nombre": "Comedor Andalucía 6 Sillas",
-   "precio": 23900,
-   "categoria": "Comedores",
-   "descripcion": "Comedor Andalucía con mesa rectangular de cubierta de ónix con greca decorativa en tono oscuro y base de madera, y 6 sillas con estructura de madera de pino y asiento y respaldo tapizados. Disponible con tela en varios colores. Los muebles de decoración que aparecen en la foto no están incluidos.",
-   "caracteristicas": [
-    "Mesa rectangular con cubierta de ónix",
-    "Greca decorativa en la cubierta",
-    "6 sillas con estructura de madera de pino",
-    "Asiento y respaldo tapizados",
-    "Tela disponible en varios colores"
-   ],
-   "imagenes": [
-    "imgs/comedor_andalucia-1.jpg",
-    "imgs/comedor_andalucia-2.jpg"
-   ],
-   "destacado": false,
-   "visible": true,
-   "sku": "comedor_andalucia"
-  },
-  {
-   "id": "comedor_madrid",
-   "nombre": "Comedor Madrid 6 Sillas",
-   "precio": 19900,
-   "categoria": "Comedores",
-   "descripcion": "Comedor Madrid con mesa rectangular de cubierta con chapa de parota y base de madera de pino, y 6 sillas tapizadas con respaldo capitonado, tachuelas metálicas decorativas y detalle de madera en el respaldo. Disponible con tela en varios colores. Los muebles de decoración que aparecen en la foto no están incluidos.",
-   "caracteristicas": [
-    "Mesa rectangular con cubierta con chapa de parota",
-    "Base y estructura de madera de pino",
-    "6 sillas tapizadas con respaldo capitonado",
-    "Tachuelas metálicas decorativas",
-    "Tela disponible en varios colores"
-   ],
-   "imagenes": [
-    "imgs/comedor_madrid-1.jpg",
-    "imgs/comedor_madrid-2.jpg"
-   ],
-   "destacado": false,
-   "visible": true,
-   "sku": "comedor_madrid"
-  },
-  {
-   "id": "comedor_juarez",
-   "nombre": "Comedor Juárez 6 Sillas",
-   "precio": 10900,
-   "categoria": "Comedores",
-   "descripcion": "Comedor Juárez de madera de pino, con mesa rectangular de patas rectas y 6 sillas con respaldo de barrotes y asiento tapizado. Disponible con tela en varios colores y madera en acabados chocolate, nogal y caoba. Los muebles de decoración que aparecen en la segunda foto no están incluidos.",
-   "caracteristicas": [
-    "Mesa rectangular de madera de pino",
-    "6 sillas con respaldo de barrotes",
-    "Asientos tapizados",
-    "Tela disponible en varios colores",
-    "Madera disponible en chocolate, nogal y caoba"
-   ],
-   "imagenes": [
-    "imgs/comedor_juarez-1.jpg",
-    "imgs/comedor_juarez-2.jpg"
-   ],
-   "destacado": false,
-   "visible": true,
-   "sku": "comedor_juarez"
-  },
-  {
-   "id": "comedor_saltillo",
-   "nombre": "Comedor Saltillo 6 Lugares",
-   "precio": 10900,
-   "categoria": "Comedores",
-   "descripcion": "Comedor Saltillo de madera, con mesa rectangular, 4 sillas con respaldo de barrotes y 1 banca para dos personas, con asientos tapizados. Disponible con tela en varios colores y madera en acabados nogal, caoba y chocolate. Los muebles de decoración que aparecen en la segunda foto no están incluidos.",
-   "caracteristicas": [
-    "Mesa rectangular de madera",
-    "4 sillas con respaldo de barrotes",
-    "1 banca para dos personas",
-    "Asientos tapizados",
-    "Tela disponible en varios colores",
-    "Madera disponible en nogal, caoba y chocolate"
-   ],
-   "imagenes": [
-    "imgs/comedor_saltillo-1.jpg",
-    "imgs/comedor_saltillo-2.jpg"
-   ],
-   "destacado": false,
-   "visible": true,
-   "sku": "comedor_saltillo"
-  },
-  {
-   "id": "comedor_suiza",
-   "nombre": "Comedor Suiza 6 Sillas",
-   "precio": 19900,
-   "categoria": "Comedores",
-   "descripcion": "Comedor Suiza con mesa rectangular de madera con base de columna y 6 sillas tapizadas con respaldo alto capitonado. Disponible con tela en varios colores y madera en acabados nogal, caoba y chocolate. Los muebles de decoración que aparecen en la segunda foto no están incluidos.",
-   "caracteristicas": [
-    "Mesa rectangular con base de columna",
-    "6 sillas tapizadas",
-    "Respaldo alto capitonado",
-    "Tela disponible en varios colores",
-    "Madera disponible en nogal, caoba y chocolate"
-   ],
-   "imagenes": [
-    "imgs/comedor_suiza-1.jpg",
-    "imgs/comedor_suiza-2.jpg"
-   ],
-   "destacado": false,
-   "visible": true,
-   "sku": "comedor_suiza"
-  }
- ]
+  "productos": [
+    {
+      "id": "vitrina_barcelona",
+      "nombre": "Vitrina Barcelona",
+      "precio": 9500,
+      "categoria": "Vitrinas y Alacenas",
+      "descripcion": "Vitrina con puertas de vidrio y cajones en la base. Diseño elegante color negro, ideal para exhibir vajillas y decoración.",
+      "caracteristicas": [
+        "Puertas de vidrio",
+        "Cajones en la base",
+        "Color negro",
+        "Diseño elegante"
+      ],
+      "imagenes": [
+        "imgs/vitrina_barcelona-1.jpg",
+        "imgs/vitrina_barcelona-2.jpg"
+      ],
+      "destacado": false,
+      "visible": true,
+      "sku": "vitrina_barcelona"
+    },
+    {
+      "id": "vitrina_gema",
+      "nombre": "Vitrina Gema",
+      "precio": 6500,
+      "categoria": "Vitrinas y Alacenas",
+      "descripcion": "Vitrina modular de 3 cuerpos con puertas de vidrio y cajones metálicos. Elegante y funcional.",
+      "caracteristicas": [
+        "3 cuerpos modulares",
+        "Puertas de vidrio",
+        "Cajones metálicos"
+      ],
+      "imagenes": [
+        "imgs/vitrina_gema-1.jpg",
+        "imgs/vitrina_gema-2.jpg"
+      ],
+      "destacado": false,
+      "visible": true,
+      "sku": "vitrina_gema"
+    },
+    {
+      "id": "ropero_gran_vestidor",
+      "nombre": "Ropero Gran Vestidor",
+      "precio": 14900,
+      "categoria": "Roperos y Cómodas",
+      "descripcion": "Ropero de gran capacidad con entrepaños superiores, múltiples puertas, cajones y espejo de cuerpo completo.",
+      "caracteristicas": [
+        "Entrepaños superiores",
+        "Múltiples puertas",
+        "Cajones organizadores",
+        "Espejo de cuerpo completo"
+      ],
+      "imagenes": [
+        "imgs/ropero_gran_vestidor-1.jpg",
+        "imgs/ropero_gran_vestidor-2.jpg"
+      ],
+      "destacado": true,
+      "visible": true,
+      "sku": "ropero_gran_vestidor"
+    },
+    {
+      "id": "ropero_atavio",
+      "nombre": "Ropero Atavío",
+      "precio": 10900,
+      "categoria": "Roperos y Cómodas",
+      "descripcion": "Ropero con entrepaños superiores, espejo lateral de cuerpo completo y cajones interiores organizadores. Color negro.",
+      "caracteristicas": [
+        "Entrepaños superiores",
+        "Espejo lateral cuerpo completo",
+        "Cajones organizadores",
+        "Color negro"
+      ],
+      "imagenes": [
+        "imgs/ropero_atavio-1.jpg",
+        "imgs/ropero_atavio-2.jpg"
+      ],
+      "destacado": true,
+      "visible": true,
+      "sku": "ropero_atavio"
+    },
+    {
+      "id": "ropero_cofre",
+      "nombre": "Ropero Cofre 2 Puertas Maletero",
+      "precio": 5900,
+      "categoria": "Roperos y Cómodas",
+      "descripcion": "Ropero compacto con entrepaños superiores, espejo y cajones internos. Ideal para habitaciones pequeñas. Con ruedas.",
+      "caracteristicas": [
+        "Entrepaños superiores",
+        "Espejo",
+        "Cajones internos",
+        "Con ruedas",
+        "Compacto"
+      ],
+      "imagenes": [
+        "imgs/ropero_cofre-1.jpg",
+        "imgs/ropero_cofre-2.jpg",
+        "imgs/ropero_cofre-3.jpg"
+      ],
+      "destacado": false,
+      "visible": true,
+      "sku": "ropero_cofre"
+    },
+    {
+      "id": "ropero_persianas",
+      "nombre": "Ropero Persianas 1.50",
+      "precio": 8900,
+      "categoria": "Roperos y Cómodas",
+      "descripcion": "Ropero estilo clásico con puertas tipo persiana en madera, espejo lateral y cajones en la base. Acabado caoba.",
+      "caracteristicas": [
+        "Puertas tipo persiana",
+        "Espejo lateral",
+        "Cajones en la base",
+        "Acabado caoba"
+      ],
+      "imagenes": [
+        "imgs/ropero_persianas-1.jpg",
+        "imgs/ropero_persianas-2.jpg"
+      ],
+      "destacado": false,
+      "visible": true,
+      "sku": "ropero_persianas"
+    },
+    {
+      "id": "ropero_gala",
+      "nombre": "Ropero Gala 1.50 Puertas Abatibles",
+      "precio": 8900,
+      "categoria": "Roperos y Cómodas",
+      "descripcion": "Ropero con entrepaños superiores, puertas abatibles, espejo de cuerpo completo y cajones en la base. Con ruedas.",
+      "caracteristicas": [
+        "Entrepaños superiores",
+        "Puertas abatibles",
+        "Espejo cuerpo completo",
+        "Con ruedas"
+      ],
+      "imagenes": [
+        "imgs/ropero_gala-1.jpg"
+      ],
+      "destacado": false,
+      "visible": true,
+      "sku": "ropero_gala"
+    },
+    {
+      "id": "comoda_galeria",
+      "nombre": "Cómoda Galería",
+      "precio": 4500,
+      "categoria": "Roperos y Cómodas",
+      "descripcion": "Cómoda con una puerta y 5 cajones amplios con jaladeras de metal. Interior espacioso para organizar ropa. Con ruedas.",
+      "caracteristicas": [
+        "5 cajones amplios",
+        "Jaladeras de metal",
+        "Con ruedas",
+        "1 puerta"
+      ],
+      "imagenes": [
+        "imgs/comoda_galeria-1.jpg",
+        "imgs/comoda_galeria-2.jpg"
+      ],
+      "destacado": false,
+      "visible": true,
+      "sku": "comoda_galeria"
+    },
+    {
+      "id": "alacena_brianna",
+      "nombre": "Alacena Brianna",
+      "precio": 6500,
+      "categoria": "Vitrinas y Alacenas",
+      "descripcion": "Alacena de cocina con puertas de vidrio en la parte superior y puertas sólidas con cajones en la base. Color negro.",
+      "caracteristicas": [
+        "Puertas de vidrio superiores",
+        "Puertas sólidas en base",
+        "Cajones",
+        "Color negro"
+      ],
+      "imagenes": [
+        "imgs/alacena_brianna-1.jpg",
+        "imgs/alacena_brianna-2.jpg"
+      ],
+      "destacado": false,
+      "visible": true,
+      "sku": "alacena_brianna"
+    },
+    {
+      "id": "tocador_nayeli",
+      "nombre": "Tocador Nayeli Espejos",
+      "precio": 7900,
+      "categoria": "Tocadores",
+      "descripcion": "Tocador con espejo iluminado tipo Hollywood, cubierta de espejo y múltiples cajones organizadores.",
+      "caracteristicas": [
+        "Espejo iluminado Hollywood",
+        "Cubierta de espejo",
+        "Múltiples cajones"
+      ],
+      "imagenes": [
+        "imgs/tocador_nayeli-2.jpg"
+      ],
+      "destacado": false,
+      "visible": true,
+      "sku": "tocador_nayeli"
+    },
+    {
+      "id": "tocador_jessica",
+      "nombre": "Tocador Jessica",
+      "precio": 10900,
+      "categoria": "Tocadores",
+      "descripcion": "Tocador amplio con espejo de marco doble iluminado LED, 9 cajones organizadores y amplia superficie de trabajo.",
+      "caracteristicas": [
+        "Espejo LED doble",
+        "9 cajones",
+        "Amplia superficie"
+      ],
+      "imagenes": [
+        "imgs/tocador_jessica-1.jpg",
+        "imgs/tocador_jessica-2.jpg"
+      ],
+      "destacado": true,
+      "visible": true,
+      "sku": "tocador_jessica"
+    },
+    {
+      "id": "tocador_susy",
+      "nombre": "Tocador Susy",
+      "precio": 6900,
+      "categoria": "Tocadores",
+      "descripcion": "Tocador moderno con espejo iluminado Hollywood, cajones laterales y detalles dorados. Diseño compacto y elegante.",
+      "caracteristicas": [
+        "Espejo iluminado Hollywood",
+        "Cajones laterales",
+        "Detalles dorados",
+        "Compacto"
+      ],
+      "imagenes": [
+        "imgs/tocador_susy-1.jpg",
+        "imgs/tocador_susy-2.jpg"
+      ],
+      "destacado": false,
+      "visible": true,
+      "sku": "tocador_susy"
+    },
+    {
+      "id": "base_individual",
+      "nombre": "Base Individual Moderna Tapiz",
+      "precio": 1900,
+      "categoria": "Bases y Camas",
+      "descripcion": "Base de cama individual tapizada en piel sintética color chocolate. Estructura firme, patas de madera.",
+      "caracteristicas": [
+        "Piel sintética",
+        "Color chocolate",
+        "Patas de madera",
+        "Tamaño individual"
+      ],
+      "imagenes": [
+        "imgs/base_individual-1.jpg",
+        "imgs/base_individual-2.jpg"
+      ],
+      "destacado": false,
+      "visible": true,
+      "sku": "base_individual"
+    },
+    {
+      "id": "sala_berlin",
+      "nombre": "Sala Berlín",
+      "precio": 9500,
+      "categoria": "Salas",
+      "descripcion": "Sala tipo L con chaise longue, tapicería capitonada color chocolate con costuras decorativas. Asientos amplios.",
+      "caracteristicas": [
+        "Tipo L con chaise longue",
+        "Tapicería capitonada",
+        "Color chocolate",
+        "Asientos amplios"
+      ],
+      "imagenes": [
+        "imgs/sala_berlin-1.jpg"
+      ],
+      "destacado": false,
+      "visible": true,
+      "sku": "sala_berlin"
+    },
+    {
+      "id": "sala_milan",
+      "nombre": "Sala Milán",
+      "precio": 13900,
+      "categoria": "Salas",
+      "descripcion": "Sala tipo L con chaise longue en tela bouclé color hueso. Diseño moderno y minimalista, cojines incluidos. Patas de madera.",
+      "caracteristicas": [
+        "Tipo L con chaise longue",
+        "Tela bouclé",
+        "Color hueso",
+        "Cojines incluidos",
+        "Patas de madera"
+      ],
+      "imagenes": [
+        "imgs/sala_milan-1.jpg",
+        "imgs/sala_milan-2.jpg",
+        "imgs/sala_milan-3.jpg"
+      ],
+      "destacado": true,
+      "visible": true,
+      "sku": "sala_milan"
+    },
+    {
+      "id": "sala_sarahi",
+      "nombre": "Sala Sarahí",
+      "precio": 13900,
+      "categoria": "Salas",
+      "descripcion": "Sala tipo L en tela microfibra color rojo con base en piel sintética negra. Patas cromadas, cojines incluidos.",
+      "caracteristicas": [
+        "Tipo L",
+        "Microfibra roja",
+        "Base piel sintética negra",
+        "Patas cromadas",
+        "Cojines incluidos"
+      ],
+      "imagenes": [
+        "imgs/sala_sarahi-1.jpg",
+        "imgs/sala_sarahi-2.jpg"
+      ],
+      "destacado": true,
+      "visible": true,
+      "sku": "sala_sarahi"
+    },
+    {
+      "id": "estufa_iem_30",
+      "nombre": "Estufa de Piso IEM 30\" Plata",
+      "precio": 8900,
+      "categoria": "Estufas",
+      "descripcion": "Estufa de piso 30 pulgadas color plata. Gas, cubierta porcelanizada, 6 quemadores estándar, 3 parrillas de alambrón, encendido manual.",
+      "caracteristicas": [
+        "30 pulgadas",
+        "6 quemadores",
+        "Cubierta porcelanizada",
+        "3 parrillas alambrón",
+        "Gas",
+        "Encendido manual"
+      ],
+      "imagenes": [
+        "imgs/estufa_iem_30-1.jpg"
+      ],
+      "destacado": false,
+      "visible": true,
+      "sku": "EI3520BAPS1"
+    },
+    {
+      "id": "estufa_iem_20",
+      "nombre": "Estufa de Piso IEM 20\" Negro",
+      "precio": 5900,
+      "categoria": "Estufas",
+      "descripcion": "Estufa de piso 20 pulgadas color negro. Gas, cubierta porcelanizada, 4 quemadores estándar, 2 parrillas de alambrón, encendido manual.",
+      "caracteristicas": [
+        "20 pulgadas",
+        "4 quemadores",
+        "Cubierta porcelanizada",
+        "2 parrillas alambrón",
+        "Gas",
+        "Encendido manual"
+      ],
+      "imagenes": [
+        "imgs/estufa_iem_20-1.jpg"
+      ],
+      "destacado": false,
+      "visible": true,
+      "sku": "EI5020BAPN1"
+    },
+    {
+      "id": "estufa_mabe_20",
+      "nombre": "Estufa de Piso Mabe 20\" Negro",
+      "precio": 6199,
+      "categoria": "Estufas",
+      "descripcion": "Estufa de piso Mabe 20 pulgadas color negro. Gas, cubierta porcelanizada, 4 quemadores estándar, encendido manual.",
+      "caracteristicas": [
+        "20 pulgadas",
+        "4 quemadores",
+        "Cubierta porcelanizada",
+        "Gas",
+        "Encendido manual",
+        "Termocontrol 5 posiciones"
+      ],
+      "imagenes": [
+        "imgs/estufa_mabe_20-1.jpg"
+      ],
+      "destacado": false,
+      "visible": true,
+      "sku": "EM5022BAPN1"
+    },
+    {
+      "id": "estufa_mabe_30",
+      "nombre": "Estufa de Piso Mabe 30\" Acero",
+      "precio": 9899,
+      "categoria": "Estufas",
+      "descripcion": "Estufa de piso Mabe 30 pulgadas acero inoxidable. 6 quemadores, parrillas de fundición, encendido electrónico.",
+      "caracteristicas": [
+        "30 pulgadas",
+        "6 quemadores",
+        "Acero inoxidable",
+        "Parrillas de fundición",
+        "Encendido electrónico"
+      ],
+      "imagenes": [
+        "imgs/estufa_mabe_30-1.jpg"
+      ],
+      "destacado": true,
+      "visible": true,
+      "sku": "EM7654BFIS3"
+    },
+    {
+      "id": "estufa_mabe_empotre",
+      "nombre": "Estufa de Empotre Mabe 30\" Plata",
+      "precio": 13900,
+      "categoria": "Estufas",
+      "descripcion": "Estufa de empotre Mabe 80 cm acero inoxidable. 6 quemadores con jumbo, capelo de cristal templado, parrillas de fundición.",
+      "caracteristicas": [
+        "80 cm",
+        "6 quemadores",
+        "2 quemadores jumbo",
+        "Capelo cristal templado",
+        "Parrillas de fundición"
+      ],
+      "imagenes": [
+        "imgs/estufa_mabe_empotre-1.jpg"
+      ],
+      "destacado": false,
+      "visible": true,
+      "sku": "MA0C80400CI0"
+    },
+    {
+      "id": "parrilla_iem_51",
+      "nombre": "Parrilla de Gas IEM 51 cm Blanco",
+      "precio": 1950,
+      "categoria": "Estufas",
+      "descripcion": "Parrilla de gas IEM 51 cm color blanco. 4 quemadores troquelados, 2 parrillas de alambrón, encendido manual con cerillo.",
+      "caracteristicas": [
+        "51 cm",
+        "4 quemadores",
+        "Acero inox",
+        "Encendido manual",
+        "Color blanco"
+      ],
+      "imagenes": [
+        "imgs/parrilla_iem_51-1.jpg"
+      ],
+      "destacado": false,
+      "visible": true,
+      "sku": "PSI51BB0"
+    },
+    {
+      "id": "lavadora_mabe_21kg",
+      "nombre": "Lavadora Mabe 21 kg Blanco",
+      "precio": 13900,
+      "categoria": "Lavadoras",
+      "descripcion": "Lavadora automática carga superior Mabe 21 kg. 11 programas, 6 niveles de temperatura, tina de acero inoxidable.",
+      "caracteristicas": [
+        "21 kg",
+        "11 programas",
+        "6 temperaturas",
+        "Tina acero inox",
+        "Carga superior"
+      ],
+      "imagenes": [
+        "imgs/lavadora_mabe_21kg-1.jpg"
+      ],
+      "destacado": true,
+      "visible": true,
+      "sku": "LMA71214VBAB0"
+    },
+    {
+      "id": "lavadora_mabe_24kg",
+      "nombre": "Lavadora Mabe 24 kg Blanco",
+      "precio": 14499,
+      "categoria": "Lavadoras",
+      "descripcion": "Lavadora automática carga superior Mabe 24 kg. 11 ciclos, tapa de vidrio, agitador, tina de acero inoxidable.",
+      "caracteristicas": [
+        "24 kg",
+        "11 ciclos",
+        "Tapa de vidrio",
+        "Agitador",
+        "Tina acero inox"
+      ],
+      "imagenes": [
+        "imgs/lavadora_mabe_24kg-1.jpg"
+      ],
+      "destacado": false,
+      "visible": true,
+      "sku": "LMA74215WBAB1"
+    },
+    {
+      "id": "lavadora_mabe_16kg",
+      "nombre": "Lavadora Mabe 16 kg Blanco",
+      "precio": 11900,
+      "categoria": "Lavadoras",
+      "descripcion": "Lavadora automática carga superior Mabe 16 kg. 7 programas, agitador, tina de acero inoxidable.",
+      "caracteristicas": [
+        "16 kg",
+        "7 programas",
+        "Agitador",
+        "Tina acero inox",
+        "Carga superior"
+      ],
+      "imagenes": [
+        "imgs/lavadora_mabe_16kg-1.jpg"
+      ],
+      "destacado": false,
+      "visible": true,
+      "sku": "LMA76112CBAB0"
+    },
+    {
+      "id": "lavadora_mabe_18kg",
+      "nombre": "Lavadora Mabe 18 kg Blanco",
+      "precio": 12400,
+      "categoria": "Lavadoras",
+      "descripcion": "Lavadora automática carga superior Mabe 18 kg. 3 niveles de agua, 7 programas, agitador, tina de acero inoxidable.",
+      "caracteristicas": [
+        "18 kg",
+        "7 programas",
+        "3 niveles de agua",
+        "Agitador",
+        "Tina acero inox"
+      ],
+      "imagenes": [
+        "imgs/lavadora_mabe_18kg-1.jpg"
+      ],
+      "destacado": false,
+      "visible": true,
+      "sku": "LMA78112CBAB0"
+    },
+    {
+      "id": "lavadora_mabe_19kg",
+      "nombre": "Lavadora Mabe 19 kg Blanco",
+      "precio": 12900,
+      "categoria": "Lavadoras",
+      "descripcion": "Lavadora automática carga superior Mabe 19 kg. 11 ciclos, 6 temperaturas, tapa de vidrio, tina de acero inoxidable.",
+      "caracteristicas": [
+        "19 kg",
+        "11 ciclos",
+        "6 temperaturas",
+        "Tapa de vidrio",
+        "Tina acero inox"
+      ],
+      "imagenes": [
+        "imgs/lavadora_mabe_19kg-1.jpg"
+      ],
+      "destacado": false,
+      "visible": true,
+      "sku": "LMA79114VBAK0"
+    },
+    {
+      "id": "lavadora_mabe_redonda",
+      "nombre": "Lavadora Redonda Mabe 16 kg",
+      "precio": 5490,
+      "categoria": "Lavadoras",
+      "descripcion": "Lavadora redonda Mabe 16 kg. Nivel de agua manual, agitador, tina porcelanizada, desagüe por gravedad.",
+      "caracteristicas": [
+        "16 kg",
+        "Redonda",
+        "Agitador",
+        "Tina porcelanizada",
+        "Desagüe por gravedad"
+      ],
+      "imagenes": [
+        "imgs/lavadora_mabe_redonda-1.jpg"
+      ],
+      "destacado": false,
+      "visible": true,
+      "sku": "LRM16A"
+    },
+    {
+      "id": "refrigerador_mabe_8p",
+      "nombre": "Refrigerador Mabe 8 pies Plata",
+      "precio": 7900,
+      "categoria": "Refrigeradores",
+      "descripcion": "Refrigerador Mabe 8 pies 1 puerta color plata. Despachador de agua 2L, congelador superior, parrillas de cristal templado.",
+      "caracteristicas": [
+        "8 pies",
+        "1 puerta",
+        "Despachador de agua 2L",
+        "Congelador superior",
+        "Cristal templado"
+      ],
+      "imagenes": [
+        "imgs/refrigerador_mabe_8p-1.jpg"
+      ],
+      "destacado": false,
+      "visible": true,
+      "sku": "RMA210PYMRM0"
+    },
+    {
+      "id": "refrigerador_mabe_8p_negro",
+      "nombre": "Refrigerador Mabe 8 pies Negro",
+      "precio": 7900,
+      "categoria": "Refrigeradores",
+      "descripcion": "Refrigerador Mabe 8 pies 1 puerta color negro. Despachador de agua 2L, congelador superior, parrillas de cristal templado.",
+      "caracteristicas": [
+        "8 pies",
+        "1 puerta",
+        "Despachador de agua 2L",
+        "Congelador superior",
+        "Color negro"
+      ],
+      "imagenes": [
+        "imgs/refrigerador_mabe_8p_negro-1.jpg"
+      ],
+      "destacado": false,
+      "visible": true,
+      "sku": "RMA210PYMRP0"
+    },
+    {
+      "id": "refrigerador_mabe_10p",
+      "nombre": "Refrigerador Mabe 10 pies Inox",
+      "precio": 11900,
+      "categoria": "Refrigeradores",
+      "descripcion": "Refrigerador Mabe 10 pies 2 puertas inox mate. Despachador de agua 2L, jaladera full grip, cajón legumbrero con tapa.",
+      "caracteristicas": [
+        "10 pies",
+        "2 puertas",
+        "Inox mate",
+        "Despachador 2L",
+        "Cajón legumbrero"
+      ],
+      "imagenes": [
+        "imgs/refrigerador_mabe_10p-1.jpg"
+      ],
+      "destacado": true,
+      "visible": true,
+      "sku": "RMA250FYMRM0"
+    },
+    {
+      "id": "refrigerador_mabe_10p_pocket",
+      "nombre": "Refrigerador Mabe 10 pies Inox Pocket",
+      "precio": 10900,
+      "categoria": "Refrigeradores",
+      "descripcion": "Refrigerador Mabe 10 pies 2 puertas inox mate. Jaladera tipo pocket, cajón legumbrero cristal, hieleras, hueveras, automático.",
+      "caracteristicas": [
+        "10 pies",
+        "2 puertas",
+        "Jaladera pocket",
+        "Hieleras y hueveras",
+        "Automático"
+      ],
+      "imagenes": [
+        "imgs/refrigerador_mabe_10p_pocket-1.jpg"
+      ],
+      "destacado": false,
+      "visible": true,
+      "sku": "RMA250PVMRM0"
+    },
+    {
+      "id": "sillon_amapola",
+      "nombre": "Sillón Amapola",
+      "precio": 2600,
+      "categoria": "Sillones",
+      "descripcion": "Sillón Amapola con estructura 100% madera de pino. Respaldo envolvente en forma de concha con costuras verticales acolchonadas, asiento acolchonado y patas de madera para mayor resistencia.",
+      "caracteristicas": [
+        "Medidas: 63 cm diámetro x 87 cm alto",
+        "Estructura 100% madera de pino",
+        "Respaldo tipo concha con costuras verticales",
+        "Asiento acolchonado",
+        "Patas de madera"
+      ],
+      "imagenes": [
+        "imgs/sillon_amapola-1.jpg"
+      ],
+      "destacado": false,
+      "visible": true,
+      "sku": "sillon_amapola"
+    },
+    {
+      "id": "comoda_xalapa",
+      "nombre": "Cómoda Xalapa",
+      "precio": 4900,
+      "categoria": "Roperos y Cómodas",
+      "descripcion": "Cómoda Xalapa fabricada 100% en madera de pino. Sección izquierda con 2 puertas abatibles y colgadores metálicos; sección derecha con cajones apilados con jaladeras metálicas. Base con ruedas para fácil desplazamiento.",
+      "caracteristicas": [
+        "Medidas: 120 cm alto x 120 cm largo x 50 cm fondo",
+        "100% madera de pino",
+        "2 puertas con colgadores metálicos",
+        "Cajones con jaladeras metálicas",
+        "Ruedas para fácil desplazamiento"
+      ],
+      "imagenes": [
+        "imgs/comoda_xalapa-1.jpg",
+        "imgs/comoda_xalapa-2.jpg",
+        "imgs/comoda_xalapa-3.jpg"
+      ],
+      "destacado": false,
+      "visible": true,
+      "sku": "comoda_xalapa"
+    },
+    {
+      "id": "ropero_gala_corredizo",
+      "nombre": "Ropero Gala Corredizo",
+      "precio": 8900,
+      "categoria": "Roperos y Cómodas",
+      "descripcion": "Ropero Gala fabricado en madera de pino. Parte superior con 3 puertas abatibles; parte media con 2 puertas corredizas con paneles verticales estilo tablero para zona de colgar y puerta derecha con espejo y entrepaños; parte inferior con 2 puertas laterales y 2 cajones al centro. Disponible en varios colores.",
+      "caracteristicas": [
+        "Medidas: 2.04 m alto x 1.52 m largo x 57 cm fondo",
+        "Estructura de madera de pino",
+        "2 puertas corredizas con zona para colgar",
+        "Puerta con espejo y entrepaños",
+        "Maletero superior de 3 puertas",
+        "2 puertas inferiores y 2 cajones",
+        "Disponible en varios colores"
+      ],
+      "imagenes": [
+        "imgs/ropero_gala_corredizo-1.jpg",
+        "imgs/ropero_gala_corredizo-2.jpg",
+        "imgs/ropero_gala_corredizo-3.jpg"
+      ],
+      "destacado": false,
+      "visible": true,
+      "sku": "ropero_gala_corredizo"
+    },
+    {
+      "id": "sillon_mickey",
+      "nombre": "Sillón Mickey",
+      "precio": 2300,
+      "categoria": "Sillones",
+      "descripcion": "Sillón Mickey para 1 persona, de diseño acogedor. Respaldo alto y envolvente con detalles capitonados y laterales ligeramente curveados, asiento de cojín acolchonado de perfil redondeado, reposabrazos compactos ligeramente inclinados hacia afuera y patas de madera de pino para mayor resistencia.",
+      "caracteristicas": [
+        "Medidas: 63 cm ancho x 69 cm fondo x 86 cm alto",
+        "Respaldo alto capitonado",
+        "Asiento acolchonado",
+        "Reposabrazos compactos",
+        "Patas de madera de pino"
+      ],
+      "imagenes": [
+        "imgs/sillon_mickey-1.jpg",
+        "imgs/sillon_mickey-2.jpg",
+        "imgs/sillon_mickey-3.jpg"
+      ],
+      "destacado": false,
+      "visible": true,
+      "sku": "sillon_mickey"
+    },
+    {
+      "id": "ropero_percha",
+      "nombre": "Ropero Percha",
+      "precio": 6900,
+      "categoria": "Roperos y Cómodas",
+      "descripcion": "Ropero Percha fabricado 100% en madera de pino y MDF para un acabado elegante. Módulo izquierdo con 2 puertas abatibles con espacio para colgar y 4 cajones; módulo derecho con puerta de espejo completo, entrepaños y 1 cajón. Terminado en poliuretano de gran calidad.",
+      "caracteristicas": [
+        "Medidas: 180 cm alto x 118 cm largo x 50 cm fondo",
+        "Madera de pino y MDF",
+        "2 puertas abatibles con zona para colgar",
+        "Puerta con espejo de cuerpo completo y entrepaños",
+        "5 cajones",
+        "Acabado en poliuretano"
+      ],
+      "imagenes": [
+        "imgs/ropero_percha-1.jpg",
+        "imgs/ropero_percha-2.jpg",
+        "imgs/ropero_percha-3.jpg"
+      ],
+      "destacado": false,
+      "visible": true,
+      "sku": "ropero_percha"
+    },
+    {
+      "id": "sala_karla",
+      "nombre": "Sala Karla",
+      "precio": 13900,
+      "categoria": "Salas",
+      "descripcion": "Sala Karla conformada por 3 piezas (sofá, loveseat e individual), acolchonadas para máxima comodidad en el uso diario. Reposabrazos acolchonados e incluye 6 cojines.",
+      "caracteristicas": [
+        "Individual: 90 cm largo x 84 cm fondo x 74 cm alto",
+        "Loveseat: 1.35 m largo x 84 cm fondo x 74 cm alto",
+        "Sofá: 1.90 m largo x 84 cm fondo x 74 cm alto",
+        "Reposabrazos acolchonados",
+        "Incluye 6 cojines",
+        "Patas cromadas"
+      ],
+      "imagenes": [
+        "imgs/sala_karla-1.jpg"
+      ],
+      "destacado": false,
+      "visible": true,
+      "sku": "sala_karla"
+    },
+    {
+      "id": "sala_rosario",
+      "nombre": "Sala Rosario",
+      "precio": 10900,
+      "categoria": "Salas",
+      "descripcion": "Sala Rosario de estilo clásico, conformada por 3 piezas (sofá, loveseat e individual). Tapizado en tela color vino combinada con tapiz rayado en tonos dorados, brazos redondeados y asientos acolchonados para máxima comodidad en el uso diario. Incluye cojines decorativos a juego.",
+      "caracteristicas": [
+        "Juego de 3 piezas: sofá, loveseat e individual",
+        "Tela color vino con tapiz rayado dorado",
+        "Brazos redondeados",
+        "Asientos acolchonados",
+        "Cojines decorativos incluidos"
+      ],
+      "imagenes": [
+        "imgs/sala_rosario-1.jpg",
+        "imgs/sala_rosario-2.jpg",
+        "imgs/sala_rosario-3.jpg"
+      ],
+      "destacado": false,
+      "visible": true,
+      "sku": "sala_rosario"
+    },
+    {
+      "id": "sofacama_oslo",
+      "nombre": "Sofacama Oslo Base Madera",
+      "precio": 6900,
+      "categoria": "Sofacamas",
+      "descripcion": "Sofacama Oslo con superficie acolchonada y acabado capitonado en respaldo y asiento, sin reposabrazos laterales. Base fabricada 100% en madera de pino para mayor resistencia. Disponible en varios colores.",
+      "caracteristicas": [
+        "Medidas: 1.80 m largo (acostado) x 1.25 m fondo x 1.0 m alto",
+        "Se convierte en cama",
+        "Acabado capitonado",
+        "Base 100% madera de pino",
+        "Disponible en varios colores"
+      ],
+      "imagenes": [
+        "imgs/sofacama_oslo-1.jpg",
+        "imgs/sofacama_oslo-2.jpg",
+        "imgs/sofacama_oslo-3.jpg"
+      ],
+      "destacado": false,
+      "visible": true,
+      "sku": "sofacama_oslo"
+    },
+    {
+      "id": "sofacama_portavasos",
+      "nombre": "Sofacama Módulo Portavasos",
+      "precio": 7900,
+      "categoria": "Sofacamas",
+      "descripcion": "Sofacama acolchonado con acabado capitonado. Su zona media abatible revela un módulo portavasos ideal para 2 personas. Respaldo y asiento acolchonados para brindar la mayor comodidad posible.",
+      "caracteristicas": [
+        "Medidas: 1.80 m largo (acostado) x 1.25 m fondo x 1.0 m alto",
+        "Se convierte en cama",
+        "Módulo central abatible con portavasos para 2",
+        "Acabado capitonado",
+        "Base de madera"
+      ],
+      "imagenes": [
+        "imgs/sofacama_portavasos-1.jpg",
+        "imgs/sofacama_portavasos-2.jpg",
+        "imgs/sofacama_portavasos-3.jpg",
+        "imgs/sofacama_portavasos-4.jpg"
+      ],
+      "destacado": false,
+      "visible": true,
+      "sku": "sofacama_portavasos"
+    },
+    {
+      "id": "colchon_cozumel_mat",
+      "nombre": "Colchón Cozumel Matrimonial",
+      "precio": 4900,
+      "categoria": "Colchones",
+      "descripcion": "Colchón Cozumel con colchoneta superior tipo pillow top y tapiz acolchado, para un descanso suave y cómodo todos los días. Medidas matrimonial: 135 cm de ancho × 190 cm de largo × 30 cm de altura.",
+      "caracteristicas": [
+        "Tamaño Matrimonial",
+        "Ancho: 135 cm",
+        "Largo: 190 cm",
+        "Altura: 30 cm",
+        "Colchoneta superior pillow top",
+        "Tapiz acolchado"
+      ],
+      "imagenes": [
+        "imgs/colchon_cozumel-1.jpg"
+      ],
+      "destacado": false,
+      "visible": true,
+      "sku": "colchon_cozumel_mat"
+    },
+    {
+      "id": "colchon_cozumel_ind",
+      "nombre": "Colchón Cozumel Individual",
+      "precio": 4500,
+      "categoria": "Colchones",
+      "descripcion": "Colchón Cozumel con colchoneta superior tipo pillow top y tapiz acolchado, para un descanso suave y cómodo todos los días. Medidas individual: 100 cm de ancho × 190 cm de largo × 30 cm de altura.",
+      "caracteristicas": [
+        "Tamaño Individual",
+        "Ancho: 100 cm",
+        "Largo: 190 cm",
+        "Altura: 30 cm",
+        "Colchoneta superior pillow top",
+        "Tapiz acolchado"
+      ],
+      "imagenes": [
+        "imgs/colchon_cozumel-1.jpg"
+      ],
+      "destacado": false,
+      "visible": true,
+      "sku": "colchon_cozumel_ind"
+    },
+    {
+      "id": "colchon_surprising_relax_mat",
+      "nombre": "Colchón Surprising Relax Matrimonial",
+      "precio": 6900,
+      "categoria": "Colchones",
+      "descripcion": "Colchón Surprising Relax con sistema de descanso High Resistance: avanzado sistema Carreiro elaborado con las materias primas más selectas. Medidas matrimonial: 135 cm de ancho × 190 cm de largo × 30 cm de altura.",
+      "caracteristicas": [
+        "Tamaño Matrimonial",
+        "Ancho: 135 cm",
+        "Largo: 190 cm",
+        "Altura: 30 cm",
+        "Sistema de descanso High Resistance",
+        "Sistema Carreiro con materias primas selectas"
+      ],
+      "imagenes": [
+        "imgs/colchon_surprising_relax-1.jpg"
+      ],
+      "destacado": true,
+      "visible": true,
+      "sku": "colchon_surprising_relax_mat"
+    },
+    {
+      "id": "colchon_surprising_relax_king",
+      "nombre": "Colchón Surprising Relax King Size",
+      "precio": 8900,
+      "categoria": "Colchones",
+      "descripcion": "Colchón Surprising Relax con sistema de descanso High Resistance: avanzado sistema Carreiro elaborado con las materias primas más selectas. Medidas king size: 190 cm de ancho × 190 cm de largo × 30 cm de altura.",
+      "caracteristicas": [
+        "Tamaño King Size",
+        "Ancho: 190 cm",
+        "Largo: 190 cm",
+        "Altura: 30 cm",
+        "Sistema de descanso High Resistance",
+        "Sistema Carreiro con materias primas selectas"
+      ],
+      "imagenes": [
+        "imgs/colchon_surprising_relax-1.jpg"
+      ],
+      "destacado": false,
+      "visible": true,
+      "sku": "colchon_surprising_relax_king"
+    },
+    {
+      "id": "colchon_super_europeo_mat",
+      "nombre": "Colchón Súper Europeo Matrimonial",
+      "precio": 6900,
+      "categoria": "Colchones",
+      "descripcion": "Colchón Súper Europeo con tecnología Continuity Coil: sistema de soporte a base de resorte continuo, doble colchoneta y confort suave. Medidas matrimonial: 135 cm de ancho × 190 cm de largo × 32 cm de altura.",
+      "caracteristicas": [
+        "Tamaño Matrimonial",
+        "Ancho: 135 cm",
+        "Largo: 190 cm",
+        "Altura: 32 cm",
+        "Tecnología Continuity Coil",
+        "Resorte continuo",
+        "Doble colchoneta",
+        "Confort suave"
+      ],
+      "imagenes": [
+        "imgs/colchon_super_europeo-1.jpg"
+      ],
+      "destacado": false,
+      "visible": true,
+      "sku": "colchon_super_europeo_mat"
+    },
+    {
+      "id": "colchon_super_europeo_ind",
+      "nombre": "Colchón Súper Europeo Individual",
+      "precio": 5400,
+      "categoria": "Colchones",
+      "descripcion": "Colchón Súper Europeo con tecnología Continuity Coil: sistema de soporte a base de resorte continuo, doble colchoneta y confort suave. Medidas individual: 100 cm de ancho × 190 cm de largo × 32 cm de altura.",
+      "caracteristicas": [
+        "Tamaño Individual",
+        "Ancho: 100 cm",
+        "Largo: 190 cm",
+        "Altura: 32 cm",
+        "Tecnología Continuity Coil",
+        "Resorte continuo",
+        "Doble colchoneta",
+        "Confort suave"
+      ],
+      "imagenes": [
+        "imgs/colchon_super_europeo-1.jpg"
+      ],
+      "destacado": false,
+      "visible": true,
+      "sku": "colchon_super_europeo_ind"
+    },
+    {
+      "id": "colchon_super_europeo_king",
+      "nombre": "Colchón Súper Europeo King Size",
+      "precio": 9500,
+      "categoria": "Colchones",
+      "descripcion": "Colchón Súper Europeo con tecnología Continuity Coil: sistema de soporte a base de resorte continuo, doble colchoneta y confort suave. Medidas king size: 190 cm de ancho × 190 cm de largo × 32 cm de altura.",
+      "caracteristicas": [
+        "Tamaño King Size",
+        "Ancho: 190 cm",
+        "Largo: 190 cm",
+        "Altura: 32 cm",
+        "Tecnología Continuity Coil",
+        "Resorte continuo",
+        "Doble colchoneta",
+        "Confort suave"
+      ],
+      "imagenes": [
+        "imgs/colchon_super_europeo-1.jpg"
+      ],
+      "destacado": false,
+      "visible": true,
+      "sku": "colchon_super_europeo_king"
+    },
+    {
+      "id": "colchon_extra_cardenal_mat",
+      "nombre": "Colchón Extra Cardenal Matrimonial",
+      "precio": 7900,
+      "categoria": "Colchones",
+      "descripcion": "Colchón Extra Cardenal con sistema de descanso High Resistance: avanzado sistema Carreiro con las materias primas más selectas, el más alto de la línea (34 cm). Medidas matrimonial: 135 cm de ancho × 190 cm de largo × 34 cm de altura.",
+      "caracteristicas": [
+        "Tamaño Matrimonial",
+        "Ancho: 135 cm",
+        "Largo: 190 cm",
+        "Altura: 34 cm",
+        "Sistema de descanso High Resistance",
+        "Sistema Carreiro con materias primas selectas"
+      ],
+      "imagenes": [
+        "imgs/colchon_extra_cardenal-1.jpg"
+      ],
+      "destacado": false,
+      "visible": true,
+      "sku": "colchon_extra_cardenal_mat"
+    },
+    {
+      "id": "colchon_extra_cardenal_ind",
+      "nombre": "Colchón Extra Cardenal Individual",
+      "precio": 5900,
+      "categoria": "Colchones",
+      "descripcion": "Colchón Extra Cardenal con sistema de descanso High Resistance: avanzado sistema Carreiro con las materias primas más selectas, el más alto de la línea (34 cm). Medidas individual: 100 cm de ancho × 190 cm de largo × 34 cm de altura.",
+      "caracteristicas": [
+        "Tamaño Individual",
+        "Ancho: 100 cm",
+        "Largo: 190 cm",
+        "Altura: 34 cm",
+        "Sistema de descanso High Resistance",
+        "Sistema Carreiro con materias primas selectas"
+      ],
+      "imagenes": [
+        "imgs/colchon_extra_cardenal-1.jpg"
+      ],
+      "destacado": false,
+      "visible": true,
+      "sku": "colchon_extra_cardenal_ind"
+    },
+    {
+      "id": "sala_winners",
+      "nombre": "Sala Winners",
+      "precio": 12900,
+      "categoria": "Salas",
+      "descripcion": "Sala Winners de 3 piezas (sofá, loveseat e individual). Respaldos capitonados en tela color naranja combinada con tapiz café en brazos y base, para darle un toque moderno y llamativo a tu sala.",
+      "caracteristicas": [
+        "Juego de 3 piezas: sofá, loveseat e individual",
+        "Respaldos capitonados",
+        "Tela naranja combinada con tapiz café",
+        "Brazos acolchonados"
+      ],
+      "imagenes": [
+        "imgs/sala_winners-1.jpg"
+      ],
+      "destacado": false,
+      "visible": true,
+      "sku": "sala_winners"
+    },
+    {
+      "id": "sala_arizona",
+      "nombre": "Sala Arizona",
+      "precio": 16900,
+      "categoria": "Salas",
+      "descripcion": "Sala Arizona de 3 piezas (sofá, loveseat e individual). Respaldos y asientos acolchonados en tela color arena, combinada con tapiz café en brazos laterales y base. Brazos amplios y mullidos para un descanso cómodo todos los días.",
+      "caracteristicas": [
+        "Juego de 3 piezas: sofá, loveseat e individual",
+        "Tela color arena con tapiz café",
+        "Respaldos acolchonados tipo capitonado",
+        "Brazos amplios y mullidos"
+      ],
+      "imagenes": [
+        "imgs/sala_arizona-1.jpg"
+      ],
+      "destacado": false,
+      "visible": true,
+      "sku": "sala_arizona"
+    },
+    {
+      "id": "sala_paulina",
+      "nombre": "Sala Paulina",
+      "precio": 13900,
+      "categoria": "Salas",
+      "descripcion": "Sala Paulina de 3 piezas (sofá, loveseat e individual). Tapizada en tela color crema con brazos redondeados y cordón decorativo en la base, acompañada de cojines con estampado de rombos en tonos tierra.",
+      "caracteristicas": [
+        "Juego de 3 piezas: sofá, loveseat e individual",
+        "Tela color crema",
+        "Brazos redondeados",
+        "Cojines decorativos incluidos",
+        "Detalle de cordón en la base"
+      ],
+      "imagenes": [
+        "imgs/sala_paulina-1.jpg"
+      ],
+      "destacado": false,
+      "visible": true,
+      "sku": "sala_paulina"
+    },
+    {
+      "id": "sala_xcaret",
+      "nombre": "Sala Xcaret",
+      "precio": 18900,
+      "categoria": "Salas",
+      "descripcion": "Sala Xcaret de 3 piezas (sofá, loveseat e individual). Tapizada en tela color chocolate con detalles en naranja terracota, brazos amplios y redondeados, asientos con cojín y patas metálicas. Incluye cojines decorativos a juego.",
+      "caracteristicas": [
+        "Juego de 3 piezas: sofá, loveseat e individual",
+        "Tela color chocolate con detalles en naranja",
+        "Brazos amplios y redondeados",
+        "Patas metálicas",
+        "Cojines decorativos incluidos"
+      ],
+      "imagenes": [
+        "imgs/sala_xcaret-1.jpg",
+        "imgs/sala_xcaret-2.jpg"
+      ],
+      "destacado": false,
+      "visible": true,
+      "sku": "sala_xcaret"
+    },
+    {
+      "id": "sala_angy",
+      "nombre": "Sala Angy",
+      "precio": 11900,
+      "categoria": "Salas",
+      "descripcion": "Sala Angy de 3 piezas (sofá, loveseat e individual). Asientos y respaldos en tela jacquard con rayas en tonos turquesa y beige, combinada con tela negra en brazos y base. Detalles en madera en los frentes de los brazos y en la base.",
+      "caracteristicas": [
+        "Juego de 3 piezas: sofá, loveseat e individual",
+        "Tela jacquard turquesa con rayas beige",
+        "Tela negra en brazos y base",
+        "Detalles en madera",
+        "Brazos redondeados"
+      ],
+      "imagenes": [
+        "imgs/sala_angy-1.jpg"
+      ],
+      "destacado": false,
+      "visible": true,
+      "sku": "sala_angy"
+    },
+    {
+      "id": "sala_copenhague",
+      "nombre": "Sala Copenhague",
+      "precio": 13400,
+      "categoria": "Salas",
+      "descripcion": "Sala Copenhague de 3 piezas (sofá, loveseat e individual). Tapizada en tela color café con franjas doradas en respaldos y asientos, brazos amplios y redondeados, con detalles tallados en madera en los frentes y la base.",
+      "caracteristicas": [
+        "Juego de 3 piezas: sofá, loveseat e individual",
+        "Tela café con franjas doradas",
+        "Brazos amplios y redondeados",
+        "Detalles tallados en madera"
+      ],
+      "imagenes": [
+        "imgs/sala_copenhague-1.jpg"
+      ],
+      "destacado": false,
+      "visible": true,
+      "sku": "sala_copenhague"
+    },
+    {
+      "id": "sala_texas",
+      "nombre": "Sala Texas",
+      "precio": 13900,
+      "categoria": "Salas",
+      "descripcion": "Sala Texas de 3 piezas (sofá, loveseat e individual). Tapizada en tela jacquard color champaña con rayas y relieve, respaldos y brazos abullonados, combinada con tela lisa dorada en laterales y base. Detalles en madera en los brazos.",
+      "caracteristicas": [
+        "Juego de 3 piezas: sofá, loveseat e individual",
+        "Tela jacquard color champaña con rayas",
+        "Respaldos y brazos abullonados",
+        "Tela lisa dorada en laterales y base",
+        "Detalles en madera"
+      ],
+      "imagenes": [
+        "imgs/sala_texas-1.jpg"
+      ],
+      "destacado": false,
+      "visible": true,
+      "sku": "sala_texas"
+    },
+    {
+      "id": "sala_ivonne",
+      "nombre": "Sala Ivonne",
+      "precio": 11900,
+      "categoria": "Salas",
+      "descripcion": "Sala Ivonne esquinera en forma de L, con chaise longue. Tapizada en tela color chocolate con costuras decorativas en contraste, respaldos con cojines y brazos rectos. Incluye cojines decorativos con estampado de círculos en tonos naranja, turquesa y café.",
+      "caracteristicas": [
+        "Sala esquinera en L con chaise longue",
+        "Tela color chocolate con costura decorativa",
+        "Respaldo con cojines",
+        "Brazos rectos",
+        "Cojines decorativos incluidos"
+      ],
+      "imagenes": [
+        "imgs/sala_ivonne-1.jpg"
+      ],
+      "destacado": false,
+      "visible": true,
+      "sku": "sala_ivonne"
+    },
+    {
+      "id": "sala_melani",
+      "nombre": "Sala Melani",
+      "precio": 21900,
+      "categoria": "Salas",
+      "descripcion": "Sala Melani de 3 piezas (sofá, loveseat e individual) de estilo clásico. Tapizada en tela jacquard de rayas con motivos florales en tonos verde suave, beige y dorado, con brazos enrollados, cordón decorativo en la base y cojines con fleco y borlas a juego.",
+      "caracteristicas": [
+        "Juego de 3 piezas: sofá, loveseat e individual",
+        "Estilo clásico",
+        "Tela jacquard de rayas con motivos florales",
+        "Brazos enrollados",
+        "Cordón decorativo en la base",
+        "Cojines con fleco y borlas incluidos"
+      ],
+      "imagenes": [
+        "imgs/sala_melani-1.jpg"
+      ],
+      "destacado": false,
+      "visible": true,
+      "sku": "sala_melani"
+    },
+    {
+      "id": "sala_paola",
+      "nombre": "Sala Paola",
+      "precio": 12900,
+      "categoria": "Salas",
+      "descripcion": "Sala Paola esquinera modular con mesa de esquina y mesa de centro triangular. Asientos y respaldos en tela aterciopelada color naranja terracota, combinada con tapiz café oscuro con costuras decorativas en contraste. Incluye cojines decorativos.",
+      "caracteristicas": [
+        "Sala esquinera modular",
+        "Mesa de esquina y mesa de centro triangular",
+        "Tela aterciopelada naranja con tapiz café oscuro",
+        "Costuras decorativas en contraste",
+        "Cojines decorativos incluidos"
+      ],
+      "imagenes": [
+        "imgs/sala_paola-1.jpg"
+      ],
+      "destacado": false,
+      "visible": true,
+      "sku": "sala_paola"
+    },
+    {
+      "id": "sala_daniela",
+      "nombre": "Sala Daniela",
+      "precio": 24900,
+      "categoria": "Salas",
+      "descripcion": "Sala Daniela de 3 piezas (sofá, loveseat e individual). Respaldos, asientos y brazos acolchonados en tela estampada de cuadros en tonos café y arena, combinada con tapiz color vino en laterales y base, con patas metálicas cromadas. Los muebles de decoración que aparecen en la foto no están incluidos.",
+      "caracteristicas": [
+        "Juego de 3 piezas: sofá, loveseat e individual",
+        "Tela estampada de cuadros en tonos café y arena",
+        "Tapiz color vino en laterales y base",
+        "Patas metálicas cromadas",
+        "Brazos y respaldos acolchonados"
+      ],
+      "imagenes": [
+        "imgs/sala_daniela-1.jpg"
+      ],
+      "destacado": false,
+      "visible": true,
+      "sku": "sala_daniela"
+    },
+    {
+      "id": "sala_venecia",
+      "nombre": "Sala Venecia",
+      "precio": 14900,
+      "categoria": "Salas",
+      "descripcion": "Sala Venecia de 3 piezas (sofá, loveseat e individual) de estilo clásico. Tapizada en tela jacquard con rayas y motivos florales en tonos azul grisáceo, gris y dorado, con respaldos y brazos abullonados, combinada con tela lisa verde olivo en laterales. Los muebles de decoración que aparecen en la foto no están incluidos.",
+      "caracteristicas": [
+        "Juego de 3 piezas: sofá, loveseat e individual",
+        "Estilo clásico",
+        "Tela jacquard con rayas y motivos florales",
+        "Respaldos y brazos abullonados",
+        "Tela lisa verde olivo en laterales"
+      ],
+      "imagenes": [
+        "imgs/sala_venecia-1.jpg"
+      ],
+      "destacado": false,
+      "visible": true,
+      "sku": "sala_venecia"
+    },
+    {
+      "id": "sala_vallarta",
+      "nombre": "Sala Vallarta",
+      "precio": 12900,
+      "categoria": "Salas",
+      "descripcion": "Sala Vallarta de 3 piezas (sofá, loveseat e individual). Respaldos y asientos abullonados en tela jacquard café con motivos dorados, combinada con tela color miel en brazos, laterales y base, con cordón decorativo. Los muebles de decoración que aparecen en la foto no están incluidos.",
+      "caracteristicas": [
+        "Juego de 3 piezas: sofá, loveseat e individual",
+        "Tela jacquard café con motivos dorados",
+        "Tela color miel en brazos y base",
+        "Cordón decorativo en la base",
+        "Respaldos y brazos abullonados"
+      ],
+      "imagenes": [
+        "imgs/sala_vallarta-1.jpg"
+      ],
+      "destacado": false,
+      "visible": true,
+      "sku": "sala_vallarta"
+    },
+    {
+      "id": "sala_alexa",
+      "nombre": "Sala Alexa",
+      "precio": 15900,
+      "categoria": "Salas",
+      "descripcion": "Sala Alexa de 3 piezas (sofá, loveseat e individual) de líneas modernas. Tapizada en tela color arena con textura tejida, brazos anchos y rectos, con cojines de respaldo estampados en tonos turquesa y gris y cojines decorativos lisos a juego. Los muebles de decoración que aparecen en la foto no están incluidos.",
+      "caracteristicas": [
+        "Juego de 3 piezas: sofá, loveseat e individual",
+        "Líneas modernas",
+        "Tela color arena con textura tejida",
+        "Brazos anchos y rectos",
+        "Cojines de respaldo estampados y cojines decorativos incluidos"
+      ],
+      "imagenes": [
+        "imgs/sala_alexa-1.jpg"
+      ],
+      "destacado": false,
+      "visible": true,
+      "sku": "sala_alexa"
+    },
+    {
+      "id": "sala_marbella",
+      "nombre": "Sala Marbella",
+      "precio": 13900,
+      "categoria": "Salas",
+      "descripcion": "Sala Marbella de 3 piezas (sofá, loveseat e individual). Respaldos y asientos en tela jacquard de rayas color champaña y café, combinada con tela chenille café chocolate en brazos, laterales y base, con detalle decorativo en la base y patas de madera. Los muebles de decoración que aparecen en la segunda foto no están incluidos.",
+      "caracteristicas": [
+        "Juego de 3 piezas: sofá, loveseat e individual",
+        "Tela jacquard de rayas champaña y café",
+        "Tela chenille café chocolate en laterales y base",
+        "Brazos redondeados",
+        "Patas de madera"
+      ],
+      "imagenes": [
+        "imgs/sala_marbella-1.jpg",
+        "imgs/sala_marbella-2.jpg"
+      ],
+      "destacado": false,
+      "visible": true,
+      "sku": "sala_marbella"
+    },
+    {
+      "id": "sala_tashiro",
+      "nombre": "Sala Tashiro",
+      "precio": 12900,
+      "categoria": "Salas",
+      "descripcion": "Sala Tashiro de 3 piezas (sofá, loveseat e individual). Respaldos y asientos acolchonados en tela de rayas color crema y champaña, combinada con tela tejida color arena en brazos, laterales y base, con molduras decorativas de madera. Los muebles de decoración que aparecen en la segunda foto no están incluidos.",
+      "caracteristicas": [
+        "Juego de 3 piezas: sofá, loveseat e individual",
+        "Tela de rayas color crema y champaña",
+        "Tela tejida color arena en laterales y base",
+        "Molduras decorativas de madera",
+        "Respaldos y asientos acolchonados"
+      ],
+      "imagenes": [
+        "imgs/sala_tashiro-1.jpg",
+        "imgs/sala_tashiro-2.jpg"
+      ],
+      "destacado": false,
+      "visible": true,
+      "sku": "sala_tashiro"
+    },
+    {
+      "id": "sala_modular_alondra",
+      "nombre": "Sala Modular Alondra",
+      "precio": 13900,
+      "categoria": "Salas",
+      "descripcion": "Sala modular esquinera Alondra, de módulos que se acomodan en L. Tapizada en tela color naranja terracota con brazos enrollados, cordón y cenefa decorativa en la base, y cojines de respaldo con estampado ondulado en tonos naranja, arena y verde olivo. Los muebles de decoración que aparecen en la segunda foto no están incluidos.",
+      "caracteristicas": [
+        "Sala esquinera modular en L",
+        "Tela color naranja terracota",
+        "Brazos enrollados",
+        "Cenefa y cordón decorativo en la base",
+        "Cojines de respaldo estampados incluidos"
+      ],
+      "imagenes": [
+        "imgs/sala_modular_alondra-1.jpg",
+        "imgs/sala_modular_alondra-2.jpg"
+      ],
+      "destacado": false,
+      "visible": true,
+      "sku": "sala_modular_alondra"
+    },
+    {
+      "id": "sala_modular_yaqui",
+      "nombre": "Sala Modular Yaqui",
+      "precio": 13900,
+      "categoria": "Salas",
+      "descripcion": "Sala modular esquinera Yaqui, de tres módulos que se acomodan en L. Respaldos y asientos capitonados en tela aterciopelada color naranja, combinada con tapiz café en brazos y base, con cojines decorativos a juego.",
+      "caracteristicas": [
+        "Sala esquinera modular de 3 módulos",
+        "Tela aterciopelada naranja con tapiz café",
+        "Respaldos capitonados",
+        "Brazos redondeados",
+        "Cojines decorativos incluidos"
+      ],
+      "imagenes": [
+        "imgs/sala_modular_yaqui-1.jpg"
+      ],
+      "destacado": false,
+      "visible": true,
+      "sku": "sala_modular_yaqui"
+    },
+    {
+      "id": "sala_antara",
+      "nombre": "Sala Antara",
+      "precio": 10900,
+      "categoria": "Salas",
+      "descripcion": "Sala Antara de líneas modernas, conformada por sofá, loveseat y taburete (puff). Asientos y respaldos en tela estampada con letras en tonos azul, café y arena, combinada con tela tejida color gris arena en brazos, laterales y base.",
+      "caracteristicas": [
+        "Juego de 3 piezas: sofá, loveseat y taburete",
+        "Líneas modernas",
+        "Tela estampada en tonos azul, café y arena",
+        "Tela tejida gris arena en brazos y base",
+        "Brazos anchos y redondeados"
+      ],
+      "imagenes": [
+        "imgs/sala_antara-1.jpg"
+      ],
+      "destacado": false,
+      "visible": true,
+      "sku": "sala_antara"
+    },
+    {
+      "id": "sala_kansas",
+      "nombre": "Sala Kansas",
+      "precio": 16900,
+      "categoria": "Salas",
+      "descripcion": "Sala Kansas de 3 piezas (sofá, loveseat e individual) de líneas modernas. Tapizada en tela color taupe con textura tejida, respaldos capitonados y brazos anchos acolchonados, con cojines decorativos estampados en tonos rojo y gris. Los muebles de decoración que aparecen en la foto no están incluidos.",
+      "caracteristicas": [
+        "Juego de 3 piezas: sofá, loveseat e individual",
+        "Líneas modernas",
+        "Tela color taupe con textura tejida",
+        "Respaldos capitonados",
+        "Brazos anchos acolchonados",
+        "Cojines decorativos estampados incluidos"
+      ],
+      "imagenes": [
+        "imgs/sala_kansas-1.jpg"
+      ],
+      "destacado": false,
+      "visible": true,
+      "sku": "sala_kansas"
+    },
+    {
+      "id": "sala_liz",
+      "nombre": "Sala Liz",
+      "precio": 16900,
+      "categoria": "Salas",
+      "descripcion": "Sala Liz de 3 piezas (sofá, loveseat e individual). Asientos y respaldos en tela de rayas color crema y azul marino, combinada con tela tejida azul marino en brazos y laterales, con brazos redondeados y cojines con fleco y borlas a juego. Los muebles de decoración que aparecen en la foto no están incluidos.",
+      "caracteristicas": [
+        "Juego de 3 piezas: sofá, loveseat e individual",
+        "Tela de rayas crema y azul marino",
+        "Tela tejida azul marino en brazos y laterales",
+        "Brazos redondeados",
+        "Cojines con fleco y borlas incluidos"
+      ],
+      "imagenes": [
+        "imgs/sala_liz-1.jpg"
+      ],
+      "destacado": false,
+      "visible": true,
+      "sku": "sala_liz"
+    },
+    {
+      "id": "sala_montse",
+      "nombre": "Sala Montse",
+      "precio": 16900,
+      "categoria": "Salas",
+      "descripcion": "Sala Montse de 3 piezas (sofá, loveseat e individual) de estilo clásico. Respaldos y asientos en tela jacquard de rayas en tonos dorado y rojizo, combinada con tela chenille color rojo en brazos, laterales y base, con molduras talladas en madera. Los muebles de decoración que aparecen en la segunda foto no están incluidos.",
+      "caracteristicas": [
+        "Juego de 3 piezas: sofá, loveseat e individual",
+        "Estilo clásico",
+        "Tela jacquard de rayas dorado y rojizo",
+        "Tela chenille roja en brazos y base",
+        "Molduras talladas en madera"
+      ],
+      "imagenes": [
+        "imgs/sala_montse-1.jpg",
+        "imgs/sala_montse-2.jpg"
+      ],
+      "destacado": false,
+      "visible": true,
+      "sku": "sala_montse"
+    },
+    {
+      "id": "sala_jessi",
+      "nombre": "Sala Jessi",
+      "precio": 10900,
+      "categoria": "Salas",
+      "descripcion": "Sala Jessi de 3 piezas (sofá, loveseat e individual) de estilo clásico. Respaldos y asientos en tela jacquard de rayas en tonos cobre y dorado, combinada con tela chenille color terracota en brazos, laterales y base, con molduras de madera. Los muebles de decoración que aparecen en la foto no están incluidos.",
+      "caracteristicas": [
+        "Juego de 3 piezas: sofá, loveseat e individual",
+        "Estilo clásico",
+        "Tela jacquard de rayas cobre y dorado",
+        "Tela chenille color terracota en brazos y base",
+        "Molduras de madera"
+      ],
+      "imagenes": [
+        "imgs/sala_jessi-1.jpg"
+      ],
+      "destacado": false,
+      "visible": true,
+      "sku": "sala_jessi"
+    },
+    {
+      "id": "sala_karina",
+      "nombre": "Sala Karina",
+      "precio": 14900,
+      "categoria": "Salas",
+      "descripcion": "Sala Karina de 3 piezas (sofá, loveseat e individual) de estilo clásico. Tapizada en tela chenille color café chocolate con brazos enrollados acolchonados, asientos en tela jacquard de rayas con motivos florales en tonos dorado y rojizo, cenefa decorativa en la base y cojines con fleco a juego. Los muebles de decoración que aparecen en la foto no están incluidos.",
+      "caracteristicas": [
+        "Juego de 3 piezas: sofá, loveseat e individual",
+        "Estilo clásico",
+        "Tela chenille café chocolate",
+        "Asientos en tela jacquard de rayas florales",
+        "Brazos enrollados acolchonados",
+        "Cojines con fleco incluidos"
+      ],
+      "imagenes": [
+        "imgs/sala_karina-1.jpg"
+      ],
+      "destacado": false,
+      "visible": true,
+      "sku": "sala_karina"
+    },
+    {
+      "id": "sala_nivada",
+      "nombre": "Sala Nivada",
+      "precio": 16900,
+      "categoria": "Salas",
+      "descripcion": "Sala Nivada de 3 piezas (sofá, loveseat e individual) de líneas modernas. Asientos y respaldos en tela color naranja terracota, combinada con tapiz café en brazos y base, patas metálicas cromadas y cojines decorativos estampados en tonos azul, naranja y café. Los muebles de decoración que aparecen en la segunda foto no están incluidos.",
+      "caracteristicas": [
+        "Juego de 3 piezas: sofá, loveseat e individual",
+        "Líneas modernas",
+        "Tela naranja terracota con tapiz café",
+        "Patas metálicas cromadas",
+        "Cojines decorativos estampados incluidos"
+      ],
+      "imagenes": [
+        "imgs/sala_nivada-1.jpg",
+        "imgs/sala_nivada-2.jpg"
+      ],
+      "destacado": false,
+      "visible": true,
+      "sku": "sala_nivada"
+    },
+    {
+      "id": "sala_imperio",
+      "nombre": "Sala Imperio",
+      "precio": 16900,
+      "categoria": "Salas",
+      "descripcion": "Sala Imperio de 3 piezas (sofá, loveseat e individual) de estilo clásico. Respaldos y asientos en tela jacquard de rayas en tonos dorado y negro, combinada con tela chenille color café en brazos acolchonados, laterales y base, con molduras talladas en madera color caoba. Los muebles de decoración que aparecen en la segunda foto no están incluidos.",
+      "caracteristicas": [
+        "Juego de 3 piezas: sofá, loveseat e individual",
+        "Estilo clásico",
+        "Tela jacquard de rayas dorado y negro",
+        "Tela chenille café en brazos y base",
+        "Molduras talladas en madera color caoba"
+      ],
+      "imagenes": [
+        "imgs/sala_imperio-1.jpg",
+        "imgs/sala_imperio-2.jpg"
+      ],
+      "destacado": false,
+      "visible": true,
+      "sku": "sala_imperio"
+    },
+    {
+      "id": "sala_rustica",
+      "nombre": "Sala Rústica",
+      "precio": 12900,
+      "categoria": "Salas",
+      "descripcion": "Sala Rústica de estilo campestre, conformada por 2 sofás de dos plazas y 1 sillón individual. Estructura y brazos anchos de madera en tono natural, con asientos y respaldos acolchonados en tela color café. Los muebles de decoración que aparecen en la segunda foto no están incluidos.",
+      "caracteristicas": [
+        "Juego de 3 piezas: 2 sofás de dos plazas y 1 sillón individual",
+        "Estilo rústico",
+        "Estructura y brazos de madera color natural",
+        "Asientos y respaldos acolchonados en tela café",
+        "Brazos anchos"
+      ],
+      "imagenes": [
+        "imgs/sala_rustica-1.jpg",
+        "imgs/sala_rustica-2.jpg"
+      ],
+      "destacado": false,
+      "visible": true,
+      "sku": "sala_rustica"
+    },
+    {
+      "id": "sala_alondra",
+      "nombre": "Sala Alondra",
+      "precio": 13900,
+      "categoria": "Salas",
+      "descripcion": "Sala Alondra de 3 piezas (sofá, loveseat e individual). Tapizada en tela aterciopelada color café chocolate con brazos enrollados y acolchonados, cenefa decorativa en la base y cojines de respaldo con estampado de círculos en tonos turquesa y café. Los muebles de decoración que aparecen en la foto no están incluidos.",
+      "caracteristicas": [
+        "Juego de 3 piezas: sofá, loveseat e individual",
+        "Tela aterciopelada color café chocolate",
+        "Brazos enrollados acolchonados",
+        "Cenefa decorativa en la base",
+        "Cojines de respaldo estampados incluidos"
+      ],
+      "imagenes": [
+        "imgs/sala_alondra-1.jpg"
+      ],
+      "destacado": false,
+      "visible": true,
+      "sku": "sala_alondra"
+    },
+    {
+      "id": "comedor_florencia",
+      "nombre": "Comedor Florencia 6 Sillas",
+      "precio": 19900,
+      "categoria": "Comedores",
+      "descripcion": "Comedor Florencia con mesa rectangular de cubierta con chapa de parota y base de dos columnas, y 6 sillas tapizadas con respaldo capitonado y tachuelas metálicas decorativas. Disponible con tela en varios colores y madera en tonos nogal, chocolate y natural. Los muebles de decoración que aparecen en la segunda foto no están incluidos.",
+      "caracteristicas": [
+        "Mesa rectangular con cubierta con chapa de parota",
+        "Base de dos columnas",
+        "6 sillas tapizadas con respaldo capitonado",
+        "Tachuelas metálicas decorativas",
+        "Tela disponible en varios colores",
+        "Madera disponible en nogal, chocolate y natural"
+      ],
+      "imagenes": [
+        "imgs/comedor_florencia-1.jpg",
+        "imgs/comedor_florencia-2.jpg"
+      ],
+      "destacado": false,
+      "visible": true,
+      "sku": "comedor_florencia"
+    },
+    {
+      "id": "comedor_francia",
+      "nombre": "Comedor Francia 6 Sillas",
+      "precio": 22900,
+      "categoria": "Comedores",
+      "descripcion": "Comedor Francia con mesa rectangular de madera con cubierta en acomodo tipo espiga y 6 sillas tapizadas con respaldo acolchonado y estructura de madera. Disponible con tela en varios colores y madera en tonos nogal, chocolate y natural. Los muebles de decoración que aparecen en la segunda foto no están incluidos.",
+      "caracteristicas": [
+        "Mesa rectangular con cubierta de madera en acomodo tipo espiga",
+        "6 sillas tapizadas con estructura de madera",
+        "Respaldo acolchonado",
+        "Tela disponible en varios colores",
+        "Madera disponible en nogal, chocolate y natural"
+      ],
+      "imagenes": [
+        "imgs/comedor_francia-1.jpg",
+        "imgs/comedor_francia-2.jpg"
+      ],
+      "destacado": false,
+      "visible": true,
+      "sku": "comedor_francia"
+    },
+    {
+      "id": "comedor_uruapan",
+      "nombre": "Comedor Uruapan 6 Sillas",
+      "precio": 13900,
+      "categoria": "Comedores",
+      "descripcion": "Comedor Uruapan de estilo clásico, con mesa rectangular de madera de pino color nogal con patas torneadas y 6 sillas con respaldo calado y asiento tapizado. Los muebles de decoración que aparecen en la segunda foto no están incluidos.",
+      "caracteristicas": [
+        "Mesa rectangular con patas torneadas",
+        "6 sillas con respaldo calado",
+        "Asientos tapizados",
+        "Madera de pino",
+        "Acabado color nogal"
+      ],
+      "imagenes": [
+        "imgs/comedor_uruapan-1.jpg",
+        "imgs/comedor_uruapan-2.jpg"
+      ],
+      "destacado": false,
+      "visible": true,
+      "sku": "comedor_uruapan"
+    },
+    {
+      "id": "comedor_andalucia",
+      "nombre": "Comedor Andalucía 6 Sillas",
+      "precio": 23900,
+      "categoria": "Comedores",
+      "descripcion": "Comedor Andalucía con mesa rectangular de cubierta de ónix con greca decorativa en tono oscuro y base de madera, y 6 sillas con estructura de madera de pino y asiento y respaldo tapizados. Disponible con tela en varios colores. Los muebles de decoración que aparecen en la foto no están incluidos.",
+      "caracteristicas": [
+        "Mesa rectangular con cubierta de ónix",
+        "Greca decorativa en la cubierta",
+        "6 sillas con estructura de madera de pino",
+        "Asiento y respaldo tapizados",
+        "Tela disponible en varios colores"
+      ],
+      "imagenes": [
+        "imgs/comedor_andalucia-1.jpg",
+        "imgs/comedor_andalucia-2.jpg"
+      ],
+      "destacado": false,
+      "visible": true,
+      "sku": "comedor_andalucia"
+    },
+    {
+      "id": "comedor_madrid",
+      "nombre": "Comedor Madrid 6 Sillas",
+      "precio": 19900,
+      "categoria": "Comedores",
+      "descripcion": "Comedor Madrid con mesa rectangular de cubierta con chapa de parota y base de madera de pino, y 6 sillas tapizadas con respaldo capitonado, tachuelas metálicas decorativas y detalle de madera en el respaldo. Disponible con tela en varios colores. Los muebles de decoración que aparecen en la foto no están incluidos.",
+      "caracteristicas": [
+        "Mesa rectangular con cubierta con chapa de parota",
+        "Base y estructura de madera de pino",
+        "6 sillas tapizadas con respaldo capitonado",
+        "Tachuelas metálicas decorativas",
+        "Tela disponible en varios colores"
+      ],
+      "imagenes": [
+        "imgs/comedor_madrid-1.jpg",
+        "imgs/comedor_madrid-2.jpg"
+      ],
+      "destacado": false,
+      "visible": true,
+      "sku": "comedor_madrid"
+    },
+    {
+      "id": "comedor_juarez",
+      "nombre": "Comedor Juárez 6 Sillas",
+      "precio": 10900,
+      "categoria": "Comedores",
+      "descripcion": "Comedor Juárez de madera de pino, con mesa rectangular de patas rectas y 6 sillas con respaldo de barrotes y asiento tapizado. Disponible con tela en varios colores y madera en acabados chocolate, nogal y caoba. Los muebles de decoración que aparecen en la segunda foto no están incluidos.",
+      "caracteristicas": [
+        "Mesa rectangular de madera de pino",
+        "6 sillas con respaldo de barrotes",
+        "Asientos tapizados",
+        "Tela disponible en varios colores",
+        "Madera disponible en chocolate, nogal y caoba"
+      ],
+      "imagenes": [
+        "imgs/comedor_juarez-1.jpg",
+        "imgs/comedor_juarez-2.jpg"
+      ],
+      "destacado": false,
+      "visible": true,
+      "sku": "comedor_juarez"
+    },
+    {
+      "id": "comedor_saltillo",
+      "nombre": "Comedor Saltillo 6 Lugares",
+      "precio": 10900,
+      "categoria": "Comedores",
+      "descripcion": "Comedor Saltillo de madera, con mesa rectangular, 4 sillas con respaldo de barrotes y 1 banca para dos personas, con asientos tapizados. Disponible con tela en varios colores y madera en acabados nogal, caoba y chocolate. Los muebles de decoración que aparecen en la segunda foto no están incluidos.",
+      "caracteristicas": [
+        "Mesa rectangular de madera",
+        "4 sillas con respaldo de barrotes",
+        "1 banca para dos personas",
+        "Asientos tapizados",
+        "Tela disponible en varios colores",
+        "Madera disponible en nogal, caoba y chocolate"
+      ],
+      "imagenes": [
+        "imgs/comedor_saltillo-1.jpg",
+        "imgs/comedor_saltillo-2.jpg"
+      ],
+      "destacado": false,
+      "visible": true,
+      "sku": "comedor_saltillo"
+    },
+    {
+      "id": "comedor_suiza",
+      "nombre": "Comedor Suiza 6 Sillas",
+      "precio": 19900,
+      "categoria": "Comedores",
+      "descripcion": "Comedor Suiza con mesa rectangular de madera con base de columna y 6 sillas tapizadas con respaldo alto capitonado. Disponible con tela en varios colores y madera en acabados nogal, caoba y chocolate. Los muebles de decoración que aparecen en la segunda foto no están incluidos.",
+      "caracteristicas": [
+        "Mesa rectangular con base de columna",
+        "6 sillas tapizadas",
+        "Respaldo alto capitonado",
+        "Tela disponible en varios colores",
+        "Madera disponible en nogal, caoba y chocolate"
+      ],
+      "imagenes": [
+        "imgs/comedor_suiza-1.jpg",
+        "imgs/comedor_suiza-2.jpg"
+      ],
+      "destacado": false,
+      "visible": true,
+      "sku": "comedor_suiza"
+    },
+    {
+      "id": "ropero_abasolo",
+      "nombre": "Ropero Abasolo",
+      "precio": 16900,
+      "categoria": "Roperos y Cómodas",
+      "descripcion": "Ropero Abasolo de gran capacidad (2.40 m de largo), fabricado en madera de pino, triplay de pino y MDF en acabado color nogal. Maletero superior de 5 puertas, cuerpo central con puerta de espejo, puerta inferior al centro y 4 cajones. Jaladeras de metal y bisagras resistentes. Con ruedas.",
+      "caracteristicas": [
+        "Medidas: 2.28 m alto x 2.40 m largo x 60 cm fondo",
+        "Madera de pino, triplay de pino y MDF",
+        "Color nogal (único color)",
+        "Maletero superior de 5 puertas",
+        "Puerta con espejo",
+        "4 cajones",
+        "Jaladeras de metal",
+        "Bisagras resistentes",
+        "Con ruedas"
+      ],
+      "imagenes": [
+        "imgs/ropero_abasolo-1.jpg",
+        "imgs/ropero_abasolo-2.jpg",
+        "imgs/ropero_abasolo-3.jpg"
+      ],
+      "destacado": false,
+      "visible": true,
+      "sku": "ropero_abasolo"
+    },
+    {
+      "id": "ropero_ares",
+      "nombre": "Ropero Ares",
+      "precio": 14900,
+      "categoria": "Roperos y Cómodas",
+      "descripcion": "Ropero Ares de gran capacidad (2.10 m de largo) en acabado color chocolate. Maletero superior de 5 puertas, cuerpo central con puerta de espejo, puerta inferior al centro y 6 cajones con jaladeras metálicas.",
+      "caracteristicas": [
+        "Medidas: 2.28 m alto x 2.10 m largo x 60 cm fondo",
+        "Color chocolate",
+        "Maletero superior de 5 puertas",
+        "Puerta con espejo",
+        "6 cajones",
+        "Jaladeras metálicas"
+      ],
+      "imagenes": [
+        "imgs/ropero_ares-1.jpg",
+        "imgs/ropero_ares-2.jpg",
+        "imgs/ropero_ares-3.jpg"
+      ],
+      "destacado": false,
+      "visible": true,
+      "sku": "ropero_ares"
+    },
+    {
+      "id": "ropero_berlin",
+      "nombre": "Ropero Berlín",
+      "precio": 12900,
+      "categoria": "Roperos y Cómodas",
+      "descripcion": "Ropero Berlín en acabado tono madera. Maletero superior de 3 puertas, cuerpo central con 2 puertas y puerta de espejo, parte inferior con 2 puertas y 2 cajones con jaladeras metálicas.",
+      "caracteristicas": [
+        "Medidas: 2.20 m alto x 1.85 m largo x 60 cm fondo",
+        "Acabado tono madera",
+        "Maletero superior de 3 puertas",
+        "Puerta con espejo",
+        "2 puertas inferiores y 2 cajones",
+        "Jaladeras metálicas"
+      ],
+      "imagenes": [
+        "imgs/ropero_berlin-1.jpg",
+        "imgs/ropero_berlin-2.jpg"
+      ],
+      "destacado": false,
+      "visible": true,
+      "sku": "ropero_berlin"
+    },
+    {
+      "id": "ropero_campeon",
+      "nombre": "Ropero Campeón",
+      "precio": 16900,
+      "categoria": "Roperos y Cómodas",
+      "descripcion": "Ropero Campeón de gran capacidad (2.10 m de largo) en acabado tono caoba. Maletero superior de 4 puertas, cuerpo central de 4 puertas, y en la parte inferior 3 puertas y 6 cajones con jaladeras metálicas.",
+      "caracteristicas": [
+        "Medidas: 2.28 m alto x 2.10 m largo x 60 cm fondo",
+        "Acabado tono caoba",
+        "Maletero superior de 4 puertas",
+        "4 puertas centrales",
+        "3 puertas inferiores y 6 cajones",
+        "Jaladeras metálicas"
+      ],
+      "imagenes": [
+        "imgs/ropero_campeon-1.jpg",
+        "imgs/ropero_campeon-2.jpg"
+      ],
+      "destacado": false,
+      "visible": true,
+      "sku": "ropero_campeon"
+    },
+    {
+      "id": "ropero_capilla",
+      "nombre": "Ropero Capilla",
+      "precio": 9900,
+      "categoria": "Roperos y Cómodas",
+      "descripcion": "Ropero Capilla en acabado color chocolate. Maletero superior de 3 puertas, cuerpo central de 3 puertas y 3 puertas inferiores con jaladeras metálicas.",
+      "caracteristicas": [
+        "Medidas: 2.20 m alto x 1.80 m largo x 60 cm fondo",
+        "Color chocolate",
+        "Maletero superior de 3 puertas",
+        "3 puertas centrales",
+        "3 puertas inferiores",
+        "Jaladeras metálicas"
+      ],
+      "imagenes": [
+        "imgs/ropero_capilla-1.jpg",
+        "imgs/ropero_capilla-2.jpg"
+      ],
+      "destacado": false,
+      "visible": true,
+      "sku": "ropero_capilla"
+    },
+    {
+      "id": "ropero_colonial",
+      "nombre": "Ropero Colonial",
+      "precio": 16900,
+      "categoria": "Roperos y Cómodas",
+      "descripcion": "Ropero Colonial de gran capacidad (2.40 m de largo) en acabado tono caoba oscuro, con puertas de panel arqueado. Maletero superior de 6 puertas, cuerpo central de 6 puertas y 8 cajones en la parte inferior con jaladeras metálicas.",
+      "caracteristicas": [
+        "Medidas: 2.28 m alto x 2.40 m largo x 60 cm fondo",
+        "Acabado tono caoba oscuro",
+        "Maletero superior de 6 puertas",
+        "6 puertas centrales",
+        "8 cajones",
+        "Jaladeras metálicas"
+      ],
+      "imagenes": [
+        "imgs/ropero_colonial-1.jpg",
+        "imgs/ropero_colonial-2.jpg"
+      ],
+      "destacado": false,
+      "visible": true,
+      "sku": "ropero_colonial"
+    },
+    {
+      "id": "ropero_diana",
+      "nombre": "Ropero Diana",
+      "precio": 10900,
+      "categoria": "Roperos y Cómodas",
+      "descripcion": "Ropero Diana en acabado color gris grafito. Maletero superior de 3 puertas, cuerpo central con 2 puertas y puerta de espejo, y 3 puertas inferiores con jaladeras metálicas.",
+      "caracteristicas": [
+        "Medidas: 2.22 m alto x 1.55 m largo x 60 cm fondo",
+        "Color gris grafito",
+        "Maletero superior de 3 puertas",
+        "Puerta con espejo",
+        "3 puertas inferiores",
+        "Jaladeras metálicas"
+      ],
+      "imagenes": [
+        "imgs/ropero_diana-1.jpg",
+        "imgs/ropero_diana-2.jpg"
+      ],
+      "destacado": false,
+      "visible": true,
+      "sku": "ropero_diana"
+    },
+    {
+      "id": "ropero_durango",
+      "nombre": "Ropero Durango",
+      "precio": 7900,
+      "categoria": "Roperos y Cómodas",
+      "descripcion": "Ropero Durango compacto en acabado color negro. Puerta abatible, puerta con espejo de cuerpo completo, entrepaños interiores y 3 cajones con jaladeras metálicas. Ideal para habitaciones donde se busca aprovechar el espacio.",
+      "caracteristicas": [
+        "Medidas: 1.90 m alto x 1.15 m largo x 60 cm fondo",
+        "Color negro",
+        "Puerta con espejo de cuerpo completo",
+        "Entrepaños interiores",
+        "3 cajones",
+        "Jaladeras metálicas"
+      ],
+      "imagenes": [
+        "imgs/ropero_durango-1.jpg",
+        "imgs/ropero_durango-2.jpg"
+      ],
+      "destacado": false,
+      "visible": true,
+      "sku": "ropero_durango"
+    },
+    {
+      "id": "ropero_emperador",
+      "nombre": "Ropero Emperador",
+      "precio": 15900,
+      "categoria": "Roperos y Cómodas",
+      "descripcion": "Ropero Emperador de gran capacidad (2.10 m de largo) en acabado tono caoba. Parte superior con 4 puertas altas de panel; parte inferior con 4 cajones y 4 puertas, con jaladeras metálicas.",
+      "caracteristicas": [
+        "Medidas: 1.90 m alto x 2.10 m largo x 60 cm fondo",
+        "Acabado tono caoba",
+        "4 puertas superiores",
+        "4 cajones",
+        "4 puertas inferiores",
+        "Jaladeras metálicas"
+      ],
+      "imagenes": [
+        "imgs/ropero_emperador-1.jpg",
+        "imgs/ropero_emperador-2.jpg"
+      ],
+      "destacado": false,
+      "visible": true,
+      "sku": "ropero_emperador"
+    },
+    {
+      "id": "ropero_espartacus",
+      "nombre": "Ropero Espartacus",
+      "precio": 13900,
+      "categoria": "Roperos y Cómodas",
+      "descripcion": "Ropero Espartacus en acabado color vino. Maletero superior de 4 puertas, cuerpo central con 2 puertas y 2 puertas con espejo, y en la parte inferior 3 cajones y 2 puertas con jaladeras metálicas.",
+      "caracteristicas": [
+        "Medidas: 2.28 m alto x 1.85 m largo x 60 cm fondo",
+        "Color vino",
+        "Maletero superior de 4 puertas",
+        "2 puertas con espejo",
+        "3 cajones",
+        "2 puertas inferiores",
+        "Jaladeras metálicas"
+      ],
+      "imagenes": [
+        "imgs/ropero_espartacus-1.jpg",
+        "imgs/ropero_espartacus-2.jpg"
+      ],
+      "destacado": false,
+      "visible": true,
+      "sku": "ropero_espartacus"
+    },
+    {
+      "id": "ropero_faraon",
+      "nombre": "Ropero Faraón",
+      "precio": 14900,
+      "categoria": "Roperos y Cómodas",
+      "descripcion": "Ropero Faraón de gran capacidad (2.10 m de largo) en acabado oscuro tono wengué. Maletero superior de 6 puertas, cuerpo central de 6 puertas con cerradura y 6 cajones en la parte inferior con jaladeras metálicas. Con ruedas.",
+      "caracteristicas": [
+        "Medidas: 2.28 m alto x 2.10 m largo x 60 cm fondo",
+        "Acabado oscuro tono wengué",
+        "Maletero superior de 6 puertas",
+        "6 puertas centrales con cerradura",
+        "6 cajones",
+        "Jaladeras metálicas",
+        "Con ruedas"
+      ],
+      "imagenes": [
+        "imgs/ropero_faraon-1.jpg",
+        "imgs/ropero_faraon-2.jpg"
+      ],
+      "destacado": false,
+      "visible": true,
+      "sku": "ropero_faraon"
+    },
+    {
+      "id": "ropero_gina",
+      "nombre": "Ropero Gina",
+      "precio": 6900,
+      "categoria": "Roperos y Cómodas",
+      "descripcion": "Ropero Gina compacto en acabado color blanco. Dos puertas abatibles en la parte superior y 3 cajones amplios con jaladeras metálicas. Con ruedas. Ideal para habitaciones pequeñas.",
+      "caracteristicas": [
+        "Medidas: 2.22 m alto x 85 cm largo x 60 cm fondo",
+        "Color blanco",
+        "2 puertas abatibles",
+        "3 cajones",
+        "Jaladeras metálicas",
+        "Con ruedas",
+        "Compacto"
+      ],
+      "imagenes": [
+        "imgs/ropero_gina-1.jpg",
+        "imgs/ropero_gina-2.jpg"
+      ],
+      "destacado": false,
+      "visible": true,
+      "sku": "ropero_gina"
+    },
+    {
+      "id": "ropero_gladiador",
+      "nombre": "Ropero Gladiador",
+      "precio": 11900,
+      "categoria": "Roperos y Cómodas",
+      "descripcion": "Ropero Gladiador en acabado color negro. Maletero superior de 4 puertas, cuerpo central con 2 puertas y 2 puertas con espejo, y en la parte inferior 3 cajones y 2 puertas con jaladeras metálicas tipo barra.",
+      "caracteristicas": [
+        "Medidas: 2.22 m alto x 1.55 m largo x 60 cm fondo",
+        "Color negro",
+        "Maletero superior de 4 puertas",
+        "2 puertas con espejo",
+        "3 cajones",
+        "2 puertas inferiores",
+        "Jaladeras metálicas tipo barra"
+      ],
+      "imagenes": [
+        "imgs/ropero_gladiador-1.jpg",
+        "imgs/ropero_gladiador-2.jpg"
+      ],
+      "destacado": false,
+      "visible": true,
+      "sku": "ropero_gladiador"
+    },
+    {
+      "id": "ropero_imperial",
+      "nombre": "Ropero Imperial",
+      "precio": 12990,
+      "categoria": "Roperos y Cómodas",
+      "descripcion": "Ropero Imperial en acabado tono caoba oscuro, con puertas de panel arqueado. Maletero superior de 3 puertas, cuerpo central de 3 puertas, y en la parte inferior 4 cajones y 1 puerta con jaladeras metálicas. Con ruedas.",
+      "caracteristicas": [
+        "Medidas: 2.22 m alto x 1.85 m largo x 60 cm fondo",
+        "Acabado tono caoba oscuro",
+        "Maletero superior de 3 puertas",
+        "3 puertas centrales",
+        "4 cajones y 1 puerta inferior",
+        "Jaladeras metálicas",
+        "Con ruedas"
+      ],
+      "imagenes": [
+        "imgs/ropero_imperial-1.jpg",
+        "imgs/ropero_imperial-2.jpg"
+      ],
+      "destacado": false,
+      "visible": true,
+      "sku": "ropero_imperial"
+    },
+    {
+      "id": "ropero_jalisco",
+      "nombre": "Ropero Jalisco",
+      "precio": 7900,
+      "categoria": "Roperos y Cómodas",
+      "descripcion": "Ropero Jalisco compacto en acabado tono caoba. Tres puertas en la parte superior, 2 puertas abajo y 3 cajones laterales con jaladeras metálicas. Ideal para habitaciones donde se busca aprovechar el espacio.",
+      "caracteristicas": [
+        "Medidas: 1.90 m alto x 1.35 m largo x 60 cm fondo",
+        "Acabado tono caoba",
+        "3 puertas superiores",
+        "2 puertas inferiores",
+        "3 cajones laterales",
+        "Jaladeras metálicas"
+      ],
+      "imagenes": [
+        "imgs/ropero_jalisco-1.jpg",
+        "imgs/ropero_jalisco-2.jpg"
+      ],
+      "destacado": false,
+      "visible": true,
+      "sku": "ropero_jalisco"
+    },
+    {
+      "id": "ropero_karla",
+      "nombre": "Ropero Karla",
+      "precio": 12900,
+      "categoria": "Roperos y Cómodas",
+      "descripcion": "Ropero Karla en acabado color negro. Maletero superior de 3 puertas, cuerpo central con 2 puertas y 1 puerta con espejo, y 3 puertas inferiores con jaladeras metálicas.",
+      "caracteristicas": [
+        "Medidas: 2.22 m alto x 1.85 m largo x 60 cm fondo",
+        "Color negro",
+        "Maletero superior de 3 puertas",
+        "Puerta con espejo",
+        "3 puertas inferiores",
+        "Jaladeras metálicas"
+      ],
+      "imagenes": [
+        "imgs/ropero_karla-1.jpg",
+        "imgs/ropero_karla-2.jpg"
+      ],
+      "destacado": false,
+      "visible": true,
+      "sku": "ropero_karla"
+    },
+    {
+      "id": "ropero_lisboa",
+      "nombre": "Ropero Lisboa",
+      "precio": 13900,
+      "categoria": "Roperos y Cómodas",
+      "descripcion": "Ropero Lisboa de gran capacidad en acabado color gris con veta de madera. Maletero superior de 3 puertas, cuerpo central de 3 puertas y 6 cajones en la parte inferior con jaladeras metálicas.",
+      "caracteristicas": [
+        "Medidas: 2.20 m alto x 1.85 m largo x 60 cm fondo",
+        "Color gris con veta de madera",
+        "Maletero superior de 3 puertas",
+        "3 puertas centrales",
+        "6 cajones",
+        "Jaladeras metálicas"
+      ],
+      "imagenes": [
+        "imgs/ropero_lisboa-1.jpg",
+        "imgs/ropero_lisboa-2.jpg"
+      ],
+      "destacado": false,
+      "visible": true,
+      "sku": "ropero_lisboa"
+    },
+    {
+      "id": "ropero_maria",
+      "nombre": "Ropero María",
+      "precio": 11900,
+      "categoria": "Roperos y Cómodas",
+      "descripcion": "Ropero María en acabado color nogal oscuro. Maletero superior de 3 puertas, cuerpo central de 3 puertas, 3 cajones laterales y 2 puertas inferiores con jaladeras metálicas.",
+      "caracteristicas": [
+        "Medidas: 2.22 m alto x 1.55 m largo x 60 cm fondo",
+        "Color nogal oscuro",
+        "Maletero superior de 3 puertas",
+        "3 puertas centrales",
+        "3 cajones laterales",
+        "2 puertas inferiores",
+        "Jaladeras metálicas"
+      ],
+      "imagenes": [
+        "imgs/ropero_maria-1.jpg",
+        "imgs/ropero_maria-2.jpg"
+      ],
+      "destacado": false,
+      "visible": true,
+      "sku": "ropero_maria"
+    },
+    {
+      "id": "ropero_mexico",
+      "nombre": "Ropero México",
+      "precio": 9900,
+      "categoria": "Roperos y Cómodas",
+      "descripcion": "Ropero México compacto en acabado color negro. Dos puertas con espejo, 4 cajones laterales, dos puertas altas para colgar y dos puertas inferiores con jaladeras metálicas. Con ruedas.",
+      "caracteristicas": [
+        "Medidas: 1.90 m alto x 1.45 m largo x 60 cm fondo",
+        "Color negro",
+        "2 puertas con espejo",
+        "4 cajones laterales",
+        "2 puertas altas y 2 puertas inferiores",
+        "Jaladeras metálicas",
+        "Con ruedas"
+      ],
+      "imagenes": [
+        "imgs/ropero_mexico-1.jpg",
+        "imgs/ropero_mexico-2.jpg"
+      ],
+      "destacado": false,
+      "visible": true,
+      "sku": "ropero_mexico"
+    }
+  ]
 }
