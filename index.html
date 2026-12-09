@@ -4,9 +4,9 @@
 <meta charset="UTF-8"/>
 <meta name="viewport" content="width=device-width,initial-scale=1.0"/>
 <title>Kuali Muebles — Tu hogar mejora, tú también</title>
-<meta name="description" content="Muebles, línea blanca y electrónica a crédito en el Estado de México. Sin buró. Tonanitla, Nextlalpan y Zumpango."/>
+<meta name="description" content="Muebles, línea blanca y electrónica a crédito en el Estado de México. Tonanitla, Nextlalpan y Zumpango."/>
 <meta property="og:title" content="Kuali Muebles"/>
-<meta property="og:description" content="Muebles y línea blanca a crédito semanal. Sin buró. Estado de México."/>
+<meta property="og:description" content="Muebles y línea blanca a crédito semanal. Estado de México."/>
 <meta property="og:image" content="imgs/og-kuali.jpg"/>
 <link rel="preconnect" href="https://fonts.googleapis.com"/>
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Montserrat:wght@300;400;500;600;700;800&display=swap" rel="stylesheet"/>
@@ -150,7 +150,7 @@ footer strong{color:#fff}
     <div>
       <div class="htag">🏷️ Ofertas especiales esta semana</div>
       <h1>Equipa tu hogar<br/>a tu ritmo.</h1>
-      <p class="hsub">Muebles, línea blanca y electrónica con crédito semanal accesible. Sin historial crediticio. Solo tu ID y comprobante de domicilio.</p>
+      <p class="hsub">Muebles, línea blanca y electrónica con crédito semanal accesible.</p>
       <div class="hbtns">
         <a class="bam" href="#cat">Ver catálogo →</a>
         <a class="bout" href="https://wa.me/525566540690?text=Hola%2C%20quiero%20info%20del%20crédito" target="_blank">¿Cómo funciona el crédito?</a>
@@ -228,7 +228,7 @@ footer strong{color:#fff}
 <a class="waf" href="https://wa.me/525566540690?text=Hola%2C%20me%20interesa%20un%20producto%20de%20Kuali%20Muebles" target="_blank">💬</a>
 
 <script>
-const WA = '525564367354';
+const WA = '525566540690';
 
 // ============================================================
 // FUENTE DE DATOS
@@ -246,6 +246,8 @@ let busqueda = '';
 const DEPTOS = [
   {cat:'', em:'🏠', nm:'Todos'},
   {cat:'Salas', em:'🛋️', nm:'Salas'},
+  {cat:'Sillones', em:'💺', nm:'Sillones'},
+  {cat:'Sofacamas', em:'🛋️', nm:'Sofacamas'},
   {cat:'Roperos y Cómodas', em:'🚪', nm:'Roperos'},
   {cat:'Tocadores', em:'💄', nm:'Tocadores'},
   {cat:'Vitrinas y Alacenas', em:'🪟', nm:'Vitrinas'},
@@ -253,6 +255,8 @@ const DEPTOS = [
   {cat:'Estufas', em:'🍳', nm:'Estufas'},
   {cat:'Lavadoras', em:'🫧', nm:'Lavadoras'},
   {cat:'Refrigeradores', em:'❄️', nm:'Refrigeradores'},
+  {cat:'Colchones', em:'😴', nm:'Colchones'},
+  {cat:'Comedores', em:'🍽️', nm:'Comedores'},
 ];
 
 function fmtPrecio(n){return n.toLocaleString('es-MX')}
@@ -283,7 +287,7 @@ function card(p){
   const imgs = p.imagenes || [];
   const multi = imgs.length > 1;
   const imgHtml = imgs.map((s,i)=>
-    `<img src="${s}" alt="${p.nombre}" class="${i===0?'act':'ina'}" loading="lazy" onerror="this.src='imgs/placeholder.jpg'"/>`
+    `<img src="${s}" alt="${p.nombre}" class="${i===0?'act':'ina'}" loading="lazy" onerror="this.src='imgs/placeholder.svg'"/>`
   ).join('');
   const dots = multi ? `<div class="dots">${imgs.map((_,i)=>`<button class="dot${i===0?' on':''}" onclick="irImg('${p.id}',${i},event)"></button>`).join('')}</div>` : '';
   const nav = multi ? `<button class="pnav prev" onclick="navImg('${p.id}',-1,event)">‹</button><button class="pnav next" onclick="navImg('${p.id}',1,event)">›</button>` : '';

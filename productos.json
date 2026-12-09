@@ -1603,6 +1603,176 @@
    "destacado": false,
    "visible": true,
    "sku": "sala_alondra"
+  },
+  {
+   "id": "comedor_florencia",
+   "nombre": "Comedor Florencia 6 Sillas",
+   "precio": 19900,
+   "categoria": "Comedores",
+   "descripcion": "Comedor Florencia con mesa rectangular de cubierta con chapa de parota y base de dos columnas, y 6 sillas tapizadas con respaldo capitonado y tachuelas metálicas decorativas. Disponible con tela en varios colores y madera en tonos nogal, chocolate y natural. Los muebles de decoración que aparecen en la segunda foto no están incluidos.",
+   "caracteristicas": [
+    "Mesa rectangular con cubierta con chapa de parota",
+    "Base de dos columnas",
+    "6 sillas tapizadas con respaldo capitonado",
+    "Tachuelas metálicas decorativas",
+    "Tela disponible en varios colores",
+    "Madera disponible en nogal, chocolate y natural"
+   ],
+   "imagenes": [
+    "imgs/comedor_florencia-1.jpg",
+    "imgs/comedor_florencia-2.jpg"
+   ],
+   "destacado": false,
+   "visible": true,
+   "sku": "comedor_florencia"
+  },
+  {
+   "id": "comedor_francia",
+   "nombre": "Comedor Francia 6 Sillas",
+   "precio": 22900,
+   "categoria": "Comedores",
+   "descripcion": "Comedor Francia con mesa rectangular de madera con cubierta en acomodo tipo espiga y 6 sillas tapizadas con respaldo acolchonado y estructura de madera. Disponible con tela en varios colores y madera en tonos nogal, chocolate y natural. Los muebles de decoración que aparecen en la segunda foto no están incluidos.",
+   "caracteristicas": [
+    "Mesa rectangular con cubierta de madera en acomodo tipo espiga",
+    "6 sillas tapizadas con estructura de madera",
+    "Respaldo acolchonado",
+    "Tela disponible en varios colores",
+    "Madera disponible en nogal, chocolate y natural"
+   ],
+   "imagenes": [
+    "imgs/comedor_francia-1.jpg",
+    "imgs/comedor_francia-2.jpg"
+   ],
+   "destacado": false,
+   "visible": true,
+   "sku": "comedor_francia"
+  },
+  {
+   "id": "comedor_uruapan",
+   "nombre": "Comedor Uruapan 6 Sillas",
+   "precio": 13900,
+   "categoria": "Comedores",
+   "descripcion": "Comedor Uruapan de estilo clásico, con mesa rectangular de madera de pino color nogal con patas torneadas y 6 sillas con respaldo calado y asiento tapizado. Los muebles de decoración que aparecen en la segunda foto no están incluidos.",
+   "caracteristicas": [
+    "Mesa rectangular con patas torneadas",
+    "6 sillas con respaldo calado",
+    "Asientos tapizados",
+    "Madera de pino",
+    "Acabado color nogal"
+   ],
+   "imagenes": [
+    "imgs/comedor_uruapan-1.jpg",
+    "imgs/comedor_uruapan-2.jpg"
+   ],
+   "destacado": false,
+   "visible": true,
+   "sku": "comedor_uruapan"
+  },
+  {
+   "id": "comedor_andalucia",
+   "nombre": "Comedor Andalucía 6 Sillas",
+   "precio": 23900,
+   "categoria": "Comedores",
+   "descripcion": "Comedor Andalucía con mesa rectangular de cubierta de ónix con greca decorativa en tono oscuro y base de madera, y 6 sillas con estructura de madera de pino y asiento y respaldo tapizados. Disponible con tela en varios colores. Los muebles de decoración que aparecen en la foto no están incluidos.",
+   "caracteristicas": [
+    "Mesa rectangular con cubierta de ónix",
+    "Greca decorativa en la cubierta",
+    "6 sillas con estructura de madera de pino",
+    "Asiento y respaldo tapizados",
+    "Tela disponible en varios colores"
+   ],
+   "imagenes": [
+    "imgs/comedor_andalucia-1.jpg",
+    "imgs/comedor_andalucia-2.jpg"
+   ],
+   "destacado": false,
+   "visible": true,
+   "sku": "comedor_andalucia"
+  },
+  {
+   "id": "comedor_madrid",
+   "nombre": "Comedor Madrid 6 Sillas",
+   "precio": 19900,
+   "categoria": "Comedores",
+   "descripcion": "Comedor Madrid con mesa rectangular de cubierta con chapa de parota y base de madera de pino, y 6 sillas tapizadas con respaldo capitonado, tachuelas metálicas decorativas y detalle de madera en el respaldo. Disponible con tela en varios colores. Los muebles de decoración que aparecen en la foto no están incluidos.",
+   "caracteristicas": [
+    "Mesa rectangular con cubierta con chapa de parota",
+    "Base y estructura de madera de pino",
+    "6 sillas tapizadas con respaldo capitonado",
+    "Tachuelas metálicas decorativas",
+    "Tela disponible en varios colores"
+   ],
+   "imagenes": [
+    "imgs/comedor_madrid-1.jpg",
+    "imgs/comedor_madrid-2.jpg"
+   ],
+   "destacado": false,
+   "visible": true,
+   "sku": "comedor_madrid"
+  },
+  {
+   "id": "comedor_juarez",
+   "nombre": "Comedor Juárez 6 Sillas",
+   "precio": 10900,
+   "categoria": "Comedores",
+   "descripcion": "Comedor Juárez de madera de pino, con mesa rectangular de patas rectas y 6 sillas con respaldo de barrotes y asiento tapizado. Disponible con tela en varios colores y madera en acabados chocolate, nogal y caoba. Los muebles de decoración que aparecen en la segunda foto no están incluidos.",
+   "caracteristicas": [
+    "Mesa rectangular de madera de pino",
+    "6 sillas con respaldo de barrotes",
+    "Asientos tapizados",
+    "Tela disponible en varios colores",
+    "Madera disponible en chocolate, nogal y caoba"
+   ],
+   "imagenes": [
+    "imgs/comedor_juarez-1.jpg",
+    "imgs/comedor_juarez-2.jpg"
+   ],
+   "destacado": false,
+   "visible": true,
+   "sku": "comedor_juarez"
+  },
+  {
+   "id": "comedor_saltillo",
+   "nombre": "Comedor Saltillo 6 Lugares",
+   "precio": 10900,
+   "categoria": "Comedores",
+   "descripcion": "Comedor Saltillo de madera, con mesa rectangular, 4 sillas con respaldo de barrotes y 1 banca para dos personas, con asientos tapizados. Disponible con tela en varios colores y madera en acabados nogal, caoba y chocolate. Los muebles de decoración que aparecen en la segunda foto no están incluidos.",
+   "caracteristicas": [
+    "Mesa rectangular de madera",
+    "4 sillas con respaldo de barrotes",
+    "1 banca para dos personas",
+    "Asientos tapizados",
+    "Tela disponible en varios colores",
+    "Madera disponible en nogal, caoba y chocolate"
+   ],
+   "imagenes": [
+    "imgs/comedor_saltillo-1.jpg",
+    "imgs/comedor_saltillo-2.jpg"
+   ],
+   "destacado": false,
+   "visible": true,
+   "sku": "comedor_saltillo"
+  },
+  {
+   "id": "comedor_suiza",
+   "nombre": "Comedor Suiza 6 Sillas",
+   "precio": 19900,
+   "categoria": "Comedores",
+   "descripcion": "Comedor Suiza con mesa rectangular de madera con base de columna y 6 sillas tapizadas con respaldo alto capitonado. Disponible con tela en varios colores y madera en acabados nogal, caoba y chocolate. Los muebles de decoración que aparecen en la segunda foto no están incluidos.",
+   "caracteristicas": [
+    "Mesa rectangular con base de columna",
+    "6 sillas tapizadas",
+    "Respaldo alto capitonado",
+    "Tela disponible en varios colores",
+    "Madera disponible en nogal, caoba y chocolate"
+   ],
+   "imagenes": [
+    "imgs/comedor_suiza-1.jpg",
+    "imgs/comedor_suiza-2.jpg"
+   ],
+   "destacado": false,
+   "visible": true,
+   "sku": "comedor_suiza"
   }
  ]
 }
